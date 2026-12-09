@@ -1,0 +1,922 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PURCARBON · Coco Paw — Concept</title>
+<meta name="robots" content="noindex,nofollow">
+<meta name="description" content="Coco Paw cat litter deodorizer: coconut-shell activated carbon, no added fragrance, made in Canada.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#1B1819;--cream:#F6E9D4;--cream2:#FFF4E1;--lime:#9DD520;--gold:#E8C480;--forest:#15281E;--moss:#386021;--serif:Georgia,"Times New Roman",serif}
+*{box-sizing:border-box;margin:0;padding:0}
+html{background:var(--forest)}
+body{font-family:Archivo,system-ui,sans-serif;color:var(--cream);background:radial-gradient(120% 80% at 70% 0%,#1d3a2a 0%,var(--forest) 45%,#0c1611 100%) fixed;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+img{display:block;max-width:100%}
+em{font-family:var(--serif);font-style:italic;font-weight:400;color:var(--lime)}
+.cream em{color:var(--moss)}
+:focus-visible{outline:2px solid var(--lime);outline-offset:3px}
+#gl{position:fixed;inset:0;width:100%;height:100%;z-index:5;pointer-events:none}
+#flash{position:fixed;inset:0;background:var(--ink);opacity:0;z-index:5;pointer-events:none}
+
+.bar{position:fixed;top:0;left:0;right:0;height:34px;z-index:21;background:var(--lime);color:var(--ink);overflow:hidden;font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;display:flex;align-items:center}
+.bar .track{display:flex;gap:64px;white-space:nowrap;animation:mq 38s linear infinite;padding-left:64px}
+@keyframes mq{to{transform:translateX(-50%)}}
+header{position:fixed;top:34px;left:0;right:0;z-index:20;display:flex;align-items:center;justify-content:space-between;padding:14px 4vw;background:linear-gradient(rgba(12,22,17,.8),rgba(12,22,17,0))}
+header .logo img{height:26px;width:auto}
+nav{display:flex;gap:28px;font-size:14px;font-weight:500}
+nav a{opacity:.8;transition:opacity .2s,color .2s}nav a:hover{opacity:1;color:var(--lime)}
+.acts{display:flex;gap:8px;align-items:center}
+.pill{border:1px solid rgba(246,233,212,.25);border-radius:999px;padding:8px 14px;font:600 12px Archivo,sans-serif;letter-spacing:.06em;color:var(--cream);background:rgba(27,24,25,.4);cursor:pointer;display:inline-flex;gap:6px;align-items:center}
+.pill b{color:var(--lime)}
+
+.sec{position:relative;min-height:100vh;display:flex;align-items:center;padding:140px 6vw 100px}
+.wrap{position:relative;z-index:6;max-width:min(580px,44vw)}
+.right .wrap{margin-left:auto}
+.cream{background:var(--cream);color:var(--ink)}
+.k{display:inline-flex;align-items:center;gap:10px;font-size:12px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--lime);margin-bottom:22px}
+.k:before{content:"";width:22px;height:2px;background:currentColor}
+.cream .k{color:var(--moss)}
+h1{font-size:clamp(46px,7vw,108px);line-height:.95;letter-spacing:-.035em;font-weight:700}
+h2{font-size:clamp(36px,4.6vw,70px);line-height:1;letter-spacing:-.03em;font-weight:700;margin-bottom:22px}
+.lead{font-size:clamp(17px,1.35vw,20px);line-height:1.55;opacity:.85;max-width:50ch;margin:24px 0 34px}
+.btn{display:inline-flex;align-items:center;gap:12px;background:var(--lime);color:var(--ink);font:700 15px Archivo,sans-serif;padding:17px 28px;border-radius:999px;border:0;cursor:pointer;transition:transform .25s,box-shadow .25s;box-shadow:0 10px 40px -10px rgba(157,213,32,.6)}
+.btn:hover{transform:translateY(-2px);box-shadow:0 16px 50px -10px rgba(157,213,32,.85)}
+.btn .ar{transition:transform .25s}.btn:hover .ar{transform:translate(3px,-3px)}
+.btn.ghost{background:transparent;color:inherit;border:1px solid rgba(246,233,212,.4);box-shadow:none}
+.row{display:flex;gap:14px;flex-wrap:wrap;align-items:center}
+.cue{position:absolute;bottom:34px;left:6vw;z-index:6;font-size:12px;letter-spacing:.14em;text-transform:uppercase;opacity:.6;display:flex;gap:12px;align-items:center}
+.cue i{width:1px;height:40px;background:var(--cream);animation:cue 1.8s ease-in-out infinite;transform-origin:top}
+@keyframes cue{0%{transform:scaleY(0)}50%{transform:scaleY(1)}100%{transform:scaleY(0)}}
+
+#science{height:500vh;display:block;padding:0}
+#science .sticky{position:sticky;z-index:6;top:0;height:100vh;display:flex;align-items:center;padding:0 6vw;overflow:hidden}
+.steps{position:relative;z-index:6;width:min(580px,100%);height:70vh;text-shadow:0 2px 30px rgba(0,0,0,.65)}
+.step{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:center;opacity:0}
+.step:first-child{opacity:1}
+.dive-ui{position:absolute;right:4vw;top:50%;transform:translateY(-50%);z-index:6;display:flex;flex-direction:column;align-items:flex-end;gap:16px}
+.count{font:800 clamp(44px,5vw,76px)/1 Archivo,sans-serif;color:var(--lime);font-variant-numeric:tabular-nums;text-align:right;text-shadow:0 0 30px rgba(157,213,32,.5)}
+.count small{display:block;font:500 11px Archivo,sans-serif;letter-spacing:.1em;text-transform:uppercase;color:var(--cream);opacity:.7;margin-top:8px;text-shadow:none}
+.prog{width:2px;height:26vh;background:rgba(246,233,212,.15);position:relative}
+.prog i{position:absolute;left:0;top:0;width:100%;background:var(--lime);height:0}
+.note{font-size:12px;opacity:.6;margin-top:18px}
+
+.bens{display:grid;gap:12px;margin-top:30px}
+.ben{display:flex;gap:18px;align-items:flex-start;padding:20px 22px;border-radius:20px;background:rgba(27,24,25,.5);border:1px solid rgba(246,233,212,.1);backdrop-filter:blur(8px)}
+.ben svg{flex:none;width:38px;height:38px;color:var(--lime)}
+.ben h3{font-size:18px;margin-bottom:4px}.ben p{opacity:.75;font-size:15px}
+
+.price{display:flex;align-items:baseline;gap:14px;flex-wrap:wrap;margin:6px 0}
+.price .big{font-size:clamp(58px,6vw,90px);font-weight:800;letter-spacing:-.04em;color:var(--lime);line-height:1}
+.price small{opacity:.7;font-size:13px}
+.ticks{list-style:none;display:grid;gap:8px;margin:18px 0 22px;font-size:15px}
+.ticks li:before{content:"✓";color:var(--lime);margin-right:10px;font-weight:800}
+.cdl{font-size:12px;letter-spacing:.12em;text-transform:uppercase;opacity:.7}
+.cd{display:flex;gap:10px;margin:10px 0 26px}
+.cd div{min-width:70px;padding:12px 10px;border-radius:14px;background:rgba(27,24,25,.55);border:1px solid rgba(157,213,32,.3);text-align:center}
+.cd b{display:block;font-size:28px;font-variant-numeric:tabular-nums}
+.cd span{font-size:10px;letter-spacing:.1em;text-transform:uppercase;opacity:.6}
+.fine{font-size:12px;opacity:.55;margin-top:16px;max-width:48ch}
+.tag3d{position:fixed;left:0;top:0;z-index:6;pointer-events:none;opacity:0;transition:opacity .4s;will-change:transform}
+#freeTag{background:var(--lime);color:var(--ink);font-weight:800;font-size:13px;padding:8px 14px;border-radius:999px;letter-spacing:.06em;box-shadow:0 0 30px rgba(157,213,32,.7)}
+
+.seg{display:inline-flex;padding:5px;border-radius:999px;background:rgba(27,24,25,.55);border:1px solid rgba(246,233,212,.15);margin:6px 0 22px;position:relative}
+.seg button{position:relative;z-index:1;background:none;border:0;color:var(--cream);font:600 14px Archivo,sans-serif;padding:12px 22px;border-radius:999px;cursor:pointer;transition:color .3s}
+.seg button.on{color:var(--ink)}
+.seg .knob{position:absolute;top:5px;bottom:5px;left:5px;border-radius:999px;background:var(--lime);transition:all .45s cubic-bezier(.7,0,.2,1)}
+.specs{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:20px 0 26px}
+.specs div{padding:16px;border-radius:16px;background:rgba(27,24,25,.5);border:1px solid rgba(246,233,212,.1)}
+.specs b{display:block;font-size:22px;margin-top:6px}.specs b small{font-size:12px;opacity:.6;font-weight:500}
+.specs span{font-size:10px;letter-spacing:.1em;text-transform:uppercase;opacity:.6}
+.hint{font-size:13px;color:var(--lime);margin-top:14px;transition:opacity .3s}
+
+#ugc{position:relative;padding:140px 0 110px}
+.ugc-in{position:relative;z-index:6}
+.ugc-head{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap;padding:0 6vw}
+.ugc-head h2{margin:0}
+.rating{display:inline-flex;align-items:center;gap:10px;padding:12px 18px;border-radius:999px;background:rgba(27,24,25,.55);border:1px solid rgba(246,233,212,.15);font-size:14px;transition:border-color .25s}
+.rating:hover{border-color:var(--lime)}
+.rating b{font-size:20px}
+.stars{font-size:19px;letter-spacing:2px;background:linear-gradient(90deg,var(--gold) calc(var(--r)/5*100%),rgba(246,233,212,.22) 0);-webkit-background-clip:text;background-clip:text;color:transparent}
+.flow{position:relative;height:min(620px,70vh);margin-top:50px;perspective:1600px;touch-action:pan-y;outline:none;overflow:hidden}
+.vcard{position:absolute;left:50%;top:0;height:100%;aspect-ratio:9/16;margin:0;border-radius:28px;overflow:hidden;background:#111;transition:transform .8s cubic-bezier(.2,.8,.2,1),opacity .8s,filter .8s,box-shadow .8s;cursor:pointer;box-shadow:0 40px 80px -30px rgba(0,0,0,.7)}
+.vcard video{width:100%;height:100%;object-fit:cover;display:block;pointer-events:none}
+.vcard.on{box-shadow:0 0 0 2px var(--lime),0 40px 90px -30px rgba(157,213,32,.5)}
+.vsnd{position:absolute;right:14px;bottom:14px;width:40px;height:40px;border-radius:50%;display:grid;place-items:center;background:rgba(27,24,25,.6);font-size:16px;opacity:0;transition:opacity .3s}
+.vcard.on .vsnd{opacity:1}
+.flow-nav{display:flex;gap:10px;justify-content:center;align-items:center;margin-top:28px;font-size:13px;font-variant-numeric:tabular-nums}
+@media (max-width:820px){.flow{height:62vh}}
+#gallery{display:block;padding:150px 0 110px}
+#gallery .wrap{max-width:none;padding:0 6vw;display:flex;justify-content:space-between;align-items:flex-end;flex-wrap:wrap;gap:20px}
+#gallery h2{margin:0}
+.strip{position:relative;z-index:6;display:flex;gap:20px;overflow-x:auto;padding:44px 6vw 20px;cursor:grab;scrollbar-width:none;user-select:none}
+.strip::-webkit-scrollbar{display:none}
+.strip figure{flex:none;width:min(400px,76vw);aspect-ratio:4/5;border-radius:28px;overflow:hidden;background:#e9dcc4}
+.strip img{width:100%;height:100%;object-fit:cover;transition:transform .8s;pointer-events:none}
+.strip figure:hover img{transform:scale(1.05)}
+.hint2{font-size:13px;font-weight:600;color:var(--moss)}
+
+.split{position:relative;z-index:6;display:grid;grid-template-columns:1fr 1fr;gap:6vw;align-items:center;width:100%}
+.split img{border-radius:32px;aspect-ratio:1;object-fit:cover;width:100%}
+
+#faq{display:block;padding:140px 6vw}
+.faq{position:relative;z-index:6;max-width:860px;margin:0 auto}
+.faq h2{text-align:center;margin-bottom:50px}
+details{border-top:1px solid rgba(27,24,25,.15);padding:24px 0}
+details:last-child{border-bottom:1px solid rgba(27,24,25,.15)}
+summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;gap:20px;font-size:clamp(18px,1.7vw,24px);font-weight:600}
+summary::-webkit-details-marker{display:none}
+summary:after{content:"+";font-weight:400;font-size:28px;line-height:1;color:var(--moss);transition:transform .3s}
+details[open] summary:after{transform:rotate(45deg)}
+details p{margin-top:14px;font-size:16px;line-height:1.6;opacity:.8;max-width:65ch}
+
+.fam-tag{padding:10px 14px;border-radius:14px;background:rgba(27,24,25,.75);border:1px solid rgba(246,233,212,.15);font-size:13px;white-space:nowrap}
+.fam-tag b{display:block;font-size:15px}
+.fam-tag small{font-size:10px;letter-spacing:.12em;text-transform:uppercase;opacity:.6}
+.fam-tag.live{border-color:var(--lime)}
+.fam-tag.live small{color:var(--lime);opacity:1}
+a.fam-tag.live.on{pointer-events:auto}
+
+#journal{display:block;padding:140px 6vw}
+#journal .wrap{max-width:none;display:flex;justify-content:space-between;align-items:flex-end;flex-wrap:wrap;gap:20px}
+#journal h2{margin:0}
+.cards{position:relative;z-index:6;display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:44px}
+.card{background:var(--cream2);border-radius:26px;overflow:hidden;transition:transform .35s,box-shadow .35s;display:flex;flex-direction:column}
+.card:hover{transform:translateY(-6px);box-shadow:0 30px 60px -30px rgba(27,24,25,.45)}
+.card img{aspect-ratio:16/11;object-fit:cover;width:100%}
+.card div{padding:22px 24px 26px;display:flex;flex-direction:column;gap:10px;flex:1}
+.card small{font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--moss);font-weight:700}
+.card h3{font-size:21px;line-height:1.2}
+.card p{font-size:14px;opacity:.7;line-height:1.5}
+.card .more{margin-top:auto;font-weight:700;font-size:14px}
+.lnk{font-weight:700;border-bottom:2px solid currentColor;padding-bottom:2px}
+
+.steps3{list-style:none;counter-reset:s;display:grid;gap:12px;margin:24px 0 30px}
+.steps3 li{counter-increment:s;display:flex;gap:16px;align-items:center;font-size:17px}
+.steps3 li:before{content:counter(s);flex:none;width:36px;height:36px;border-radius:50%;display:grid;place-items:center;border:1px solid var(--lime);color:var(--lime);font-weight:700}
+
+footer{position:relative;background:var(--ink);padding:90px 6vw 40px}
+footer .grid{position:relative;z-index:6;display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:40px}
+footer h4{font-size:18px;margin-bottom:10px}footer p{opacity:.7;font-size:14px;line-height:1.6;margin-bottom:14px}
+footer .lnk{color:var(--lime);font-size:14px}
+footer .legal{position:relative;z-index:6;margin-top:60px;padding-top:24px;border-top:1px solid rgba(246,233,212,.12);display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;font-size:12px;opacity:.6}
+
+#bubble{background:var(--cream2);color:var(--ink);font-size:14px;font-weight:600;line-height:1.35;padding:10px 16px;border-radius:18px 18px 18px 4px;max-width:230px;width:max-content;box-shadow:0 10px 30px rgba(0,0,0,.25)}
+.cur{position:fixed;left:0;top:0;width:34px;height:34px;margin:-17px 0 0 -17px;border:1.5px solid var(--lime);border-radius:50%;z-index:30;pointer-events:none;transition:width .25s,height .25s,margin .25s,background .25s}
+.cur.big{width:64px;height:64px;margin:-32px 0 0 -32px;background:rgba(157,213,32,.2)}
+@media (pointer:coarse){.cur{display:none}}
+
+@media (max-width:820px){
+  nav{display:none}
+  .sec{align-items:flex-end;padding:54vh 6vw 70px}
+  .cream.sec{padding-top:120px;align-items:center}
+  .right .wrap{margin-left:0}
+  .wrap{max-width:none}
+  .split,.cards,footer .grid{grid-template-columns:1fr}
+  #science .sticky{align-items:flex-start;padding-top:130px}
+  .dive-ui{right:6vw;top:auto;bottom:40px;transform:none}
+  .prog{display:none}
+  .cd div{min-width:58px}
+  .pill.snd span{display:none}
+}
+.preview-tag{position:fixed;left:16px;bottom:16px;z-index:25;background:rgba(27,24,25,.85);color:var(--cream);border:1px solid rgba(157,213,32,.5);border-radius:999px;padding:8px 14px;font:600 11px Archivo,sans-serif;letter-spacing:.08em;text-transform:uppercase;pointer-events:none}
+.preview-tag b{color:var(--lime)}
+.no-3d #gl,.no-3d #flash,.no-3d .tag3d{display:none}
+.no-3d #science{height:auto}.no-3d #science .sticky{position:static;height:auto;padding:130px 6vw}
+.no-3d .steps{height:auto}.no-3d .step{position:static;opacity:1!important;margin-bottom:70px;transform:none!important}
+.no-3d .dive-ui{display:none}
+@media (prefers-reduced-motion:reduce){.bar .track,.cue i{animation:none}}
+</style>
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"}}</script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>
+</head>
+<body>
+<canvas id="gl" aria-hidden="true"></canvas><div id="flash"></div>
+<div class="cur"></div>
+<div class="preview-tag" data-i18n="preview"></div>
+
+<div class="bar" aria-hidden="true"><div class="track"><span data-i18n="bar"></span><span data-i18n="bar"></span><span data-i18n="bar"></span><span data-i18n="bar"></span></div></div>
+<header>
+  <a class="logo" href="https://purcarbon.co/"><img src="https://purcarbon.co/cdn/shop/files/purcarbon-logo-white.png?v=1792592286&width=500" alt="PURCARBON"></a>
+  <nav>
+    <a href="https://purcarbon.co/products/coco-paw-cat-litter-deodorizer" data-i18n="nav_shop"></a>
+    <a href="#science" data-i18n="nav_how"></a>
+    <a href="https://purcarbon.co/blogs/freshness-journal" data-i18n="nav_journal"></a>
+    <a href="https://purcarbon.co/pages/our-story" data-i18n="nav_story"></a>
+    <a href="https://purcarbon.co/pages/contact" data-i18n="nav_contact"></a>
+  </nav>
+  <div class="acts">
+    <button class="pill snd" id="sndBtn" aria-pressed="false">♪ <span data-i18n="snd_off"></span></button>
+    <button class="pill" id="langBtn" aria-label="Language"></button>
+    <a class="pill" href="https://purcarbon.co/cart" data-i18n="cart"></a>
+  </div>
+</header>
+
+<main>
+<section class="sec" id="hero" data-sec="hero">
+  <div class="wrap">
+    <div class="k" data-i18n="hero_k"></div>
+    <h1 data-i18n="hero_t"></h1>
+    <p class="lead" data-i18n="hero_p"></p>
+    <div class="row">
+      <a class="btn" href="#offer"><span data-i18n="cta_offer"></span><span class="ar">↗</span></a>
+      <a class="btn ghost" href="#science" data-i18n="cta_how"></a>
+    </div>
+  </div>
+  <div class="cue"><i></i><span data-i18n="scroll"></span></div>
+</section>
+
+<section id="science" data-sec="science">
+  <div class="sticky">
+    <div class="steps">
+      <div class="step"><div class="k" data-i18n="sci_k"></div><h2 data-i18n="sci1"></h2><p class="lead" data-i18n="sci1p"></p></div>
+      <div class="step"><div class="k">01 · <span data-i18n="sci_pores"></span></div><h2 data-i18n="sci2"></h2><p class="lead" data-i18n="sci2p"></p></div>
+      <div class="step"><div class="k">02 · <span data-i18n="sci_ads"></span></div><h2 data-i18n="sci3"></h2><p class="lead" data-i18n="sci3p"></p></div>
+      <div class="step"><div class="k">03 · Coco Paw</div><h2 data-i18n="sci4"></h2><p class="lead" data-i18n="sci4p"></p>
+        <div class="row"><a class="btn ghost" href="https://purcarbon.co/pages/the-science-of-freshness"><span data-i18n="sci_cta"></span><span class="ar">↗</span></a></div>
+        <p class="note" data-i18n="sci_note"></p></div>
+    </div>
+    <div class="dive-ui"><div class="count"><span id="count">0</span><small data-i18n="count_lbl"></small></div><div class="prog"><i id="prog"></i></div></div>
+  </div>
+</section>
+
+<section class="sec right" id="benefits" data-sec="benefits">
+  <div class="wrap">
+    <div class="k" data-i18n="ben_k"></div>
+    <h2 data-i18n="ben_t"></h2>
+    <div class="bens">
+      <div class="ben" data-reveal><svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="2"><circle cx="20" cy="20" r="14"/><path d="M14 22c2 4 10 4 12 0M15 15h.01M25 15h.01" stroke-linecap="round"/></svg><div><h3 data-i18n="b1t"></h3><p data-i18n="b1p"></p></div></div>
+      <div class="ben" data-reveal><svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6c6 8 10 13 10 18a10 10 0 0 1-20 0c0-5 4-10 10-18z"/><path d="M8 8l24 24" stroke-linecap="round"/></svg><div><h3 data-i18n="b2t"></h3><p data-i18n="b2p"></p></div></div>
+      <div class="ben" data-reveal><svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M20 5l3 7 4-2-1 8 5-3 1 4 5 1-4 4 2 3-9-1v8h-4v-8l-9 1 2-3-4-4 5-1 1-4 5 3-1-8 4 2z"/></svg><div><h3 data-i18n="b3t"></h3><p data-i18n="b3p"></p></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="offer" data-sec="offer">
+  <div class="wrap">
+    <div class="k" data-i18n="off_k"></div>
+    <h2 data-i18n="off_t"></h2>
+    <p class="lead" data-i18n="off_p" style="margin:10px 0 18px"></p>
+    <div class="price"><span data-i18n="off_for"></span><span class="big">$59.99</span><small data-i18n="off_tax"></small></div>
+    <ul class="ticks"><li data-i18n="off_ship"></li><li data-i18n="off_free"></li></ul>
+    <div class="cdl" data-i18n="cd_lbl"></div>
+    <div class="cd" id="cd" aria-live="off">
+      <div><b id="cdD">--</b><span data-i18n="cd_d"></span></div><div><b id="cdH">--</b><span data-i18n="cd_h"></span></div>
+      <div><b id="cdM">--</b><span data-i18n="cd_m"></span></div><div><b id="cdS">--</b><span data-i18n="cd_s"></span></div>
+    </div>
+    <a class="btn" href="https://purcarbon.co/products/coco-paw-cat-litter-deodorizer?variant=54480320823480"><span data-i18n="off_cta"></span><span class="ar">↗</span></a>
+    <p class="fine" data-i18n="off_fine"></p>
+  </div>
+</section>
+<div class="tag3d" id="freeTag" data-i18n="free_tag"></div>
+
+<section class="sec" id="formats" data-sec="formats">
+  <div class="wrap">
+    <div class="k" data-i18n="fmt_k"></div>
+    <h2 data-i18n="fmt_t"></h2>
+    <div class="seg" role="tablist"><span class="knob"></span><button data-n="1" data-i18n="fmt_1" role="tab"></button><button data-n="4" class="on" data-i18n="fmt_4" role="tab"></button></div>
+    <p class="lead" id="fmtP" data-i18n="fmt4_p" style="margin:0"></p>
+    <div class="specs">
+      <div><span data-i18n="fmt_pouches"></span><b id="fmtN">4</b></div>
+      <div><span data-i18n="fmt_weight"></span><b id="fmtW">724 g <small>1.60 lb</small></b></div>
+      <div><span data-i18n="fmt_bonus"></span><b id="fmtB">+1</b></div>
+    </div>
+    <a class="btn" id="fmtCta" href="https://purcarbon.co/products/coco-paw-cat-litter-deodorizer?variant=54480320823480"><span id="fmtCtaT" data-i18n="fmt_cta4"></span><span class="ar">↗</span></a>
+    <p class="hint" id="fmtHint" data-i18n="fmt_hint"></p>
+  </div>
+</section>
+
+
+<section id="ugc" data-sec="ugc">
+  <div class="ugc-in">
+    <div class="ugc-head">
+      <div><div class="k" data-i18n="ugc_k"></div><h2 data-i18n="ugc_t"></h2></div>
+      <a class="rating" href="https://purcarbon.co/products/coco-paw-cat-litter-deodorizer#judgeme_product_reviews">
+        <span class="stars" style="--r:4.62" aria-hidden="true">★★★★★</span><b>4.62</b><span data-i18n="ugc_rev"></span><span class="ar">↗</span></a>
+    </div>
+    <div class="flow" tabindex="0" role="region" aria-roledescription="carousel" aria-label="Customer videos">
+      <figure class="vcard"><video muted playsinline preload="none" aria-label="Customer video 1" poster="https://purcarbon.co/cdn/shop/files/preview_images/fb97b0f7a13a453ab92c274f03a48fb4.thumbnail.0000000000.jpg?v=1794886614&width=600" src="https://purcarbon.co/cdn/shop/videos/c/vp/fb97b0f7a13a453ab92c274f03a48fb4/fb97b0f7a13a453ab92c274f03a48fb4.HD-1080p-4.8Mbps-101640437.mp4?v=0"></video><span class="vsnd" aria-hidden="true">🔇</span></figure>
+      <figure class="vcard"><video muted playsinline preload="none" aria-label="Customer video 2" poster="https://purcarbon.co/cdn/shop/files/preview_images/43bd74022e554fc3a239433757109595.thumbnail.0000000000.jpg?v=1794886605&width=600" src="https://purcarbon.co/cdn/shop/videos/c/vp/43bd74022e554fc3a239433757109595/43bd74022e554fc3a239433757109595.HD-720p-1.6Mbps-101640434.mp4?v=0"></video><span class="vsnd" aria-hidden="true">🔇</span></figure>
+      <figure class="vcard"><video muted playsinline preload="none" aria-label="Customer video 3" poster="https://purcarbon.co/cdn/shop/files/preview_images/096c75a7c22547a29f36faebd0fbdceb.thumbnail.0000000000.jpg?v=1794974496&width=600" src="https://purcarbon.co/cdn/shop/videos/c/vp/096c75a7c22547a29f36faebd0fbdceb/096c75a7c22547a29f36faebd0fbdceb.HD-1080p-4.8Mbps-101787961.mp4?v=0"></video><span class="vsnd" aria-hidden="true">🔇</span></figure>
+      <figure class="vcard"><video muted playsinline preload="none" aria-label="Customer video 4" poster="https://purcarbon.co/cdn/shop/files/preview_images/816087efd524454eb5dfd3fc1ca6ff50.thumbnail.0000000000.jpg?v=1794886619&width=600" src="https://purcarbon.co/cdn/shop/videos/c/vp/816087efd524454eb5dfd3fc1ca6ff50/816087efd524454eb5dfd3fc1ca6ff50.HD-1080p-2.5Mbps-101640439.mp4?v=0"></video><span class="vsnd" aria-hidden="true">🔇</span></figure>
+      <figure class="vcard"><video muted playsinline preload="none" aria-label="Customer video 5" poster="https://purcarbon.co/cdn/shop/files/preview_images/fab6d4adb4b74020b58549212dd149d7.thumbnail.0000000000.jpg?v=1794974493&width=600" src="https://purcarbon.co/cdn/shop/videos/c/vp/fab6d4adb4b74020b58549212dd149d7/fab6d4adb4b74020b58549212dd149d7.HD-1080p-3.3Mbps-101787962.mp4?v=0"></video><span class="vsnd" aria-hidden="true">🔇</span></figure>
+      <figure class="vcard"><video muted playsinline preload="none" aria-label="Customer video 6" poster="https://purcarbon.co/cdn/shop/files/preview_images/e773372f9ae94468a739b963a63626b6.thumbnail.0000000000.jpg?v=1794886631&width=600" src="https://purcarbon.co/cdn/shop/videos/c/vp/e773372f9ae94468a739b963a63626b6/e773372f9ae94468a739b963a63626b6.HD-1080p-4.8Mbps-101640435.mp4?v=0"></video><span class="vsnd" aria-hidden="true">🔇</span></figure>
+    </div>
+    <div class="flow-nav">
+      <button class="pill" id="prevV" aria-label="Previous video">←</button><span id="vIdx">1 / 6</span><button class="pill" id="nextV" aria-label="Next video">→</button>
+      <button class="pill" id="muteV" aria-pressed="false"><span data-i18n="ugc_snd"></span></button>
+    </div>
+  </div>
+</section>
+
+<section class="cream" id="gallery" data-sec="gallery">
+  <div class="wrap"><h2 data-i18n="gal_t"></h2><span class="hint2" data-i18n="gal_hint"></span></div>
+  <div class="strip">
+    <figure><img src="https://purcarbon.co/cdn/shop/files/purcarbon-coco-paw-new-year-hero.png?v=1796085341&width=900" alt="Coco Paw box of four with a white cat" loading="lazy"></figure>
+    <figure><img src="https://purcarbon.co/cdn/shop/files/purcarbon-gallery-four-pack.jpg?v=1792644428&width=900" alt="Coco Paw box of four pouches" loading="lazy"></figure>
+    <figure><img src="https://purcarbon.co/cdn/shop/t/18/assets/pc-corrections-benefits.jpg?v=51939852698645118061796580180" alt="Coco Paw in a home" loading="lazy"></figure>
+    <figure><img src="https://purcarbon.co/cdn/shop/files/pc-natural-journal-cat.jpg?v=1792727614&width=800" alt="A cat at home" loading="lazy"></figure>
+    <figure><img src="https://purcarbon.co/cdn/shop/files/CocoPawsachet1.webp?v=1791935730&width=900" alt="Coco Paw pouch" loading="lazy"></figure>
+    <figure><img src="https://purcarbon.co/cdn/shop/files/purcarbon-porous-carbon-science.png?v=1792645105&width=900" alt="Porous activated carbon illustration" loading="lazy"></figure>
+  </div>
+</section>
+
+<section class="sec cream" id="paws" data-sec="paws">
+  <div class="split">
+    <img src="https://purcarbon.co/cdn/shop/t/18/assets/pc-c11-clean-paws.jpg?v=161705609618632373281796580180" alt="White cat with clean paws" loading="lazy" data-reveal>
+    <div><div class="k" data-i18n="paw_k"></div><h2 data-i18n="paw_t"></h2><p class="lead" data-i18n="paw_p"></p>
+      <a class="btn" href="https://purcarbon.co/products/coco-paw-cat-litter-deodorizer"><span data-i18n="shop"></span><span class="ar">↗</span></a></div>
+  </div>
+</section>
+
+<section class="cream" id="faq" data-sec="faq">
+  <div class="faq">
+    <h2 data-i18n="faq_t"></h2>
+    <details><summary data-i18n="q1"></summary><p data-i18n="a1"></p></details>
+    <details><summary data-i18n="q2"></summary><p data-i18n="a2"></p></details>
+    <details><summary data-i18n="q3"></summary><p data-i18n="a3"></p></details>
+    <details><summary data-i18n="q4"></summary><p data-i18n="a4"></p></details>
+  </div>
+</section>
+
+<section class="sec" id="family" data-sec="family">
+  <div class="wrap">
+    <div class="k" data-i18n="fam_k"></div>
+    <h2 data-i18n="fam_t"></h2>
+    <p class="lead" data-i18n="fam_p"></p>
+    <a class="btn" href="https://purcarbon.co/products/coco-paw-cat-litter-deodorizer"><span data-i18n="fam_cta"></span><span class="ar">↗</span></a>
+    <p class="fine" data-i18n="fam_note"></p>
+  </div>
+</section>
+<a class="tag3d fam-tag live" data-fam="0" href="https://purcarbon.co/products/coco-paw-cat-litter-deodorizer"><small data-i18n="avail"></small><b>01 · Coco Paw</b><span data-i18n="fam0"></span></a>
+<div class="tag3d fam-tag" data-fam="1"><small data-i18n="indev"></small><b>02 · Coco Aqua</b><span data-i18n="fam1"></span></div>
+<div class="tag3d fam-tag" data-fam="2"><small data-i18n="indev"></small><b>03 · Coco Beauty</b><span data-i18n="fam2"></span></div>
+<div class="tag3d fam-tag" data-fam="3"><small data-i18n="indev"></small><b>04 · Coco Home</b><span data-i18n="fam3"></span></div>
+
+<section class="cream" id="journal" data-sec="journal">
+  <div class="wrap"><div><div class="k" data-i18n="jr_k"></div><h2 data-i18n="jr_t"></h2></div><a class="lnk" href="https://purcarbon.co/blogs/freshness-journal" data-i18n="jr_all"></a></div>
+  <div class="cards">
+    <a class="card" href="https://purcarbon.co/blogs/freshness-journal/how-often-to-clean-cat-litter-box" data-reveal><img src="https://purcarbon.co/cdn/shop/files/pc-natural-journal-cat.jpg?v=1792727614&width=800" alt="" loading="lazy"><div><small data-i18n="j1k"></small><h3 data-i18n="j1t"></h3><p data-i18n="j1p"></p><span class="more" data-i18n="read"></span></div></a>
+    <a class="card" href="https://purcarbon.co/blogs/freshness-journal/fragrance-free-litter-care-explained" data-reveal><img src="https://purcarbon.co/cdn/shop/articles/purcarbon-journal-coconut-carbon.jpg?v=1792636085&width=800" alt="" loading="lazy"><div><small data-i18n="j2k"></small><h3 data-i18n="j2t"></h3><p data-i18n="j2p"></p><span class="more" data-i18n="read"></span></div></a>
+    <a class="card" href="https://purcarbon.co/blogs/freshness-journal/simple-litter-care-reset" data-reveal><img src="https://purcarbon.co/cdn/shop/articles/purcarbon-journal-litter-routine.jpg?v=1792636080&width=800" alt="" loading="lazy"><div><small>Coco Paw</small><h3 data-i18n="j3t"></h3><p data-i18n="j3p"></p><span class="more" data-i18n="read"></span></div></a>
+  </div>
+</section>
+
+<section class="sec" id="outro" data-sec="outro">
+  <div class="wrap">
+    <div class="k" data-i18n="out_k"></div>
+    <h2 data-i18n="out_t"></h2>
+    <ol class="steps3"><li data-i18n="st1"></li><li data-i18n="st2"></li><li data-i18n="st3"></li></ol>
+    <div class="row">
+      <a class="btn" href="https://purcarbon.co/products/coco-paw-cat-litter-deodorizer?variant=54480320823480"><span data-i18n="off_cta"></span><span class="ar">↗</span></a>
+      <button class="btn ghost" id="pourBtn" data-i18n="sprinkle"></button>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer id="foot" data-sec="foot">
+  <div class="grid">
+    <div><img src="https://purcarbon.co/cdn/shop/files/purcarbon-logo-white.png?v=1792592286&width=500" alt="PURCARBON" style="height:28px;width:auto;margin-bottom:18px"><p data-i18n="a3"></p><p><a class="lnk" href="mailto:info@purcarbon.co">info@purcarbon.co</a></p></div>
+    <div><h4 data-i18n="acct_t"></h4><p data-i18n="acct_p"></p><a class="lnk" href="https://purcarbon.co/account" data-i18n="acct_cta"></a></div>
+    <div><h4 data-i18n="part_t"></h4><p data-i18n="part_p"></p><a class="lnk" href="https://purcarbon.co/pages/affiliate-program" data-i18n="part_cta"></a></div>
+  </div>
+  <div class="legal"><span>© 2026 PURCARBON · <a href="https://www.instagram.com/purcarbon_cocopaw/">Instagram</a> · <a href="https://www.facebook.com/1330182996856245">Facebook</a></span><span data-i18n="demo"></span></div>
+</footer>
+<div class="tag3d" id="bubble" aria-live="polite"></div>
+
+<script type="module">
+import * as THREE from 'three';
+import { RoundedBoxGeometry } from 'three/addons/geometries/RoundedBoxGeometry.js';
+import { mergeGeometries } from 'three/addons/utils/BufferGeometryUtils.js';
+import { RoomEnvironment } from 'three/addons/environments/RoomEnvironment.js';
+
+const $=(s,r=document)=>r.querySelector(s), $$=(s,r=document)=>[...r.querySelectorAll(s)];
+const isMobile=matchMedia('(max-width: 820px)').matches||(navigator.hardwareConcurrency||8)<=4;
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const POUCH_IMG='https://purcarbon.co/cdn/shop/files/CocoPawsachet1.webp?v=1791935730&width=1024';
+
+/* ---------- copy (EN from purcarbon.co, FR translated) ---------- */
+const T={en:{
+bar:"Holiday offer — Box of 4 + 1 free pouch &nbsp;·&nbsp; Free shipping across Canada &nbsp;·&nbsp; No added fragrance &nbsp;·&nbsp; Made in Canada",
+nav_shop:"Shop Coco Paw",nav_how:"How it works",nav_journal:"Journal",nav_story:"Our story",nav_contact:"Contact",cart:"Cart",snd_on:"Sound on",snd_off:"Sound off",
+hero_k:"Coco Paw · Cat litter deodorizer",hero_t:"One ingredient.<br><em>Everyday freshness.</em>",
+hero_p:"Coconut-shell activated carbon that helps capture litter odours. No added fragrance. Keep the litter your cat already uses.",
+cta_offer:"Get the 4 + 1 offer",cta_how:"See what's inside",scroll:"Scroll to dive in",
+sci_k:"The science within",sci_pores:"Pores",sci_ads:"Adsorption",
+sci1:"Small pores.<br><em>Remarkable potential.</em>",sci1p:"Every Coco Paw granule is coconut-shell activated carbon. Let's go inside one.",
+sci2:"A hidden network of <em>tiny pores.</em>",sci2p:"Activated carbon has a network of tiny pores: a lot of surface, folded into a small grain.",
+sci3:"Odour molecules <em>stick to the surface.</em>",sci3p:"Odour molecules can attach to the surface inside the pores. This process is called adsorption.",
+sci4:"Material science, <em>in your litter box.</em>",sci4p:"Coco Paw brings this material science into an everyday litter-care routine, without adding perfume.",
+sci_note:"Conceptual illustration. Structure and molecules are not shown to scale.",sci_cta:"Explore the science",count_lbl:"molecules adsorbed · illustration",
+ben_k:"Why Coco Paw",ben_t:"One ingredient.<br><em>Nothing to hide.</em>",
+b1t:"Coconut-shell activated carbon",b1p:"Plant-based material, thoughtfully chosen.",b2t:"No added fragrance",b2p:"Manage odours without adding perfume.",b3t:"Made in Canada",b3p:"A Montréal-based brand.",
+off_k:"Holiday offer",off_t:"Box of 4 sachets<br><em>+ 1 free sachet.</em>",off_p:"Keep the litter your cat already uses. Sprinkle in Coco Paw and mix gently.",
+off_for:"5 pouches for",off_tax:"CAD · before taxes",off_ship:"FREE shipping across Canada with this offer",off_free:"Your free bag is worth $17.99",
+cd_lbl:"Offer ends January 6, 2027",cd_d:"days",cd_h:"hours",cd_m:"min",cd_s:"sec",cd_end:"This offer has ended.",off_cta:"See the 4 + 1 offer",
+off_fine:"One-time purchases only. Cannot be combined with other promotions.",free_tag:"+1 FREE",
+fmt_k:"Find your format",fmt_t:"One bag or <em>four?</em>",fmt_1:"Single bag",fmt_4:"Box of four",
+fmt1_p:"One 181 g (0.40 lb) pouch. A simple way to bring Coco Paw into your litter-care routine.",
+fmt4_p:"Four individually sealed 181 g (0.40 lb) pouches, 724 g (1.60 lb) in total. Keep your next refresh ready.",
+fmt_pouches:"Pouches",fmt_weight:"Total weight",fmt_bonus:"Holiday bonus",fmt_cta1:"Shop the single bag",fmt_cta4:"Shop the box of four",
+fmt_hint:"Holiday offer: the box of four comes with a 5th pouch free.",
+gal_t:"Coco Paw, <em>in everyday life.</em>",gal_hint:"Drag to explore →",
+paw_k:"Clean paws",paw_t:"Clean paws, <em>even for white cats.</em>",paw_p:"Coco Paw fits into your litter-care routine. Distribute the granules through clean litter and mix according to the product label.",shop:"Shop Coco Paw",
+faq_t:"A few things <em>before you choose.</em>",
+q1:"Can I keep using my usual litter?",a1:"Yes. Add Coco Paw to clean litter, then keep up with regular scooping, litter changes and tray cleaning. Follow the product label.",
+q2:"Should I choose one bag or four?",a2:"Choose one 181 g (0.40 lb) bag to start, or a box of four separate bags to keep your next refresh ready.",
+q3:"Where does PURCARBON come from?",a3:"PURCARBON is a Montréal brand developed by LEBROHG Québec Inc. Coco Paw is made in Canada.",
+q4:"Can I speak with your team?",a4:"Yes. Email info@purcarbon.co for help with products, orders or returns.",
+fam_k:"The PURCARBON family",fam_t:"One expertise.<br><em>More possibilities.</em>",
+fam_p:"Coco Paw is our first product range, dedicated to animal well-being and care for their environment. Three other ranges are in development, each exploring a different application of our expertise.",
+fam_note:"Coco Aqua, Coco Beauty and Coco Home are in development and are not available to purchase. No launch dates are announced.",fam_cta:"Discover Coco Paw",
+avail:"Available now",indev:"In development",fam0:"Litter care and pet odours.",fam1:"Water filtration.",fam2:"Body care and hygiene.",fam3:"Air and household odours.",
+jr_k:"The freshness journal",jr_t:"A little know-how <em>goes a long way.</em>",jr_all:"Explore the journal ↗",read:"Read the article ↗",
+j1k:"Litter box care",j1t:"How Often Should You Clean a Cat Litter Box?",j1p:"A practical schedule for scooping, changing litter and washing the tray, with adjustments for homes with more than one cat.",
+j2k:"Activated carbon",j2t:"Fragrance-free litter care: what that really means",j2p:"Understand the difference between adding a scent and using porous activated carbon as part of your litter-care routine.",
+j3t:"A simple litter-care reset for a fresher home",j3p:"A practical three-step routine for cleaning the tray, using Coco Paw and keeping everyday litter care consistent.",
+out_k:"Your routine, in three moves",out_t:"Sprinkle. Mix. <em>Done.</em>",st1:"Start with clean litter in the tray.",st2:"Sprinkle Coco Paw over the litter.",st3:"Mix gently, following the product label.",sprinkle:"Sprinkle again",
+acct_t:"Customer account",acct_p:"View orders and manage subscriptions using the email used at checkout.",acct_cta:"Customer account ↗",
+part_t:"Partner with PURCARBON",part_p:"Do you create content or share our interest in animals and their environment? Tell us about your partnership idea.",part_cta:"Become a partner ↗",
+demo:"Concept redesign — demo, not the live store.",preview:"<b>●</b> Concept preview · not the official store",
+cat_hero:"Psst. Scroll down. I'll show you what's inside.",cat_benefits:"No perfume. My nose says thank you.",cat_offer:"Five pouches. The fifth one is on the house.",
+cat_formats:"New here? Start with one. Planner? Take four.",cat_gallery:"Nice photos. I'd be in them if they asked.",cat_paws:"White paws. My favourite kind.",
+cat_faq:"Questions? I've got nine lives to answer them.",cat_family:"Paw is here now. The others are still cooking.",cat_journal:"Light reading for humans.",
+ugc_k:"Real homes, real cats",ugc_t:"Coco Paw, <em>in their words.</em>",ugc_rev:"21 reviews",ugc_snd:"🔇 Sound off",ugc_snd_on:"🔊 Sound on",cat_ugc:"My friends, at home. Tap a video for sound.",cat_outro:"Watch this.",cat_outro2:"Sprinkled, mixed. Approved.",cat_foot:"Thanks for visiting. Bring treats next time.",cat_click:"Mrrp?"
+},fr:{
+bar:"Offre des Fêtes — Boîte de 4 + 1 sachet gratuit &nbsp;·&nbsp; Livraison gratuite partout au Canada &nbsp;·&nbsp; Sans parfum ajouté &nbsp;·&nbsp; Fabriqué au Canada",
+nav_shop:"Acheter Coco Paw",nav_how:"Comment ça marche",nav_journal:"Journal",nav_story:"Notre histoire",nav_contact:"Contact",cart:"Panier",snd_on:"Son activé",snd_off:"Son coupé",
+hero_k:"Coco Paw · Désodorisant pour litière",hero_t:"Un ingrédient.<br><em>Fraîcheur au quotidien.</em>",
+hero_p:"Du charbon actif de coque de noix de coco qui aide à capter les odeurs de litière. Sans parfum ajouté. Gardez la litière que votre chat utilise déjà.",
+cta_offer:"Profiter de l'offre 4 + 1",cta_how:"Voir ce qu'il y a dedans",scroll:"Défilez pour plonger",
+sci_k:"La science à l'intérieur",sci_pores:"Pores",sci_ads:"Adsorption",
+sci1:"De petits pores.<br><em>Un potentiel remarquable.</em>",sci1p:"Chaque granule de Coco Paw est du charbon actif de coque de noix de coco. Entrons dans l'un d'eux.",
+sci2:"Un réseau caché de <em>pores minuscules.</em>",sci2p:"Le charbon actif possède un réseau de pores minuscules : beaucoup de surface, repliée dans un petit grain.",
+sci3:"Les molécules d'odeur <em>se fixent à la surface.</em>",sci3p:"Les molécules d'odeur peuvent se fixer à la surface à l'intérieur des pores. Ce processus s'appelle l'adsorption.",
+sci4:"La science des matériaux, <em>dans votre litière.</em>",sci4p:"Coco Paw apporte cette science des matériaux dans votre routine de litière quotidienne, sans ajouter de parfum.",
+sci_note:"Illustration conceptuelle. La structure et les molécules ne sont pas à l'échelle.",sci_cta:"Explorer la science",count_lbl:"molécules adsorbées · illustration",
+ben_k:"Pourquoi Coco Paw",ben_t:"Un seul ingrédient.<br><em>Rien à cacher.</em>",
+b1t:"Charbon actif de coque de noix de coco",b1p:"Un matériau d'origine végétale, choisi avec soin.",b2t:"Sans parfum ajouté",b2p:"Gérez les odeurs sans ajouter de parfum.",b3t:"Fabriqué au Canada",b3p:"Une marque montréalaise.",
+off_k:"Offre des Fêtes",off_t:"Boîte de 4 sachets<br><em>+ 1 sachet gratuit.</em>",off_p:"Gardez la litière de votre chat. Saupoudrez Coco Paw et mélangez délicatement.",
+off_for:"5 sachets pour",off_tax:"CAD · avant taxes",off_ship:"Livraison GRATUITE partout au Canada avec cette offre",off_free:"Votre sachet gratuit vaut 17,99 $",
+cd_lbl:"L'offre se termine le 6 janvier 2027",cd_d:"jours",cd_h:"heures",cd_m:"min",cd_s:"s",cd_end:"Cette offre est terminée.",off_cta:"Voir l'offre 4 + 1",
+off_fine:"Achats uniques seulement. Non cumulable avec d'autres promotions.",free_tag:"+1 GRATUIT",
+fmt_k:"Trouvez votre format",fmt_t:"Un sachet ou <em>quatre?</em>",fmt_1:"Un sachet",fmt_4:"Boîte de quatre",
+fmt1_p:"Un sachet de 181 g (0,40 lb). Une façon simple d'intégrer Coco Paw à votre routine de litière.",
+fmt4_p:"Quatre sachets scellés individuellement de 181 g (0,40 lb), 724 g (1,60 lb) au total. Votre prochain rafraîchissement est prêt.",
+fmt_pouches:"Sachets",fmt_weight:"Poids total",fmt_bonus:"Bonus des Fêtes",fmt_cta1:"Acheter le sachet",fmt_cta4:"Acheter la boîte de quatre",
+fmt_hint:"Offre des Fêtes : la boîte de quatre inclut un 5e sachet gratuit.",
+gal_t:"Coco Paw, <em>au quotidien.</em>",gal_hint:"Glissez pour explorer →",
+paw_k:"Pattes propres",paw_t:"Des pattes propres, <em>même pour les chats blancs.</em>",paw_p:"Coco Paw s'intègre à votre routine de litière. Répartissez les granules dans une litière propre et mélangez selon l'étiquette du produit.",shop:"Acheter Coco Paw",
+faq_t:"Quelques questions <em>avant de choisir.</em>",
+q1:"Puis-je garder ma litière habituelle?",a1:"Oui. Ajoutez Coco Paw à une litière propre, puis continuez à ramasser, changer la litière et nettoyer le bac régulièrement. Suivez l'étiquette du produit.",
+q2:"Un sachet ou quatre?",a2:"Choisissez un sachet de 181 g (0,40 lb) pour commencer, ou une boîte de quatre sachets séparés pour garder votre prochain rafraîchissement prêt.",
+q3:"D'où vient PURCARBON?",a3:"PURCARBON est une marque montréalaise développée par LEBROHG Québec Inc. Coco Paw est fabriqué au Canada.",
+q4:"Puis-je parler à votre équipe?",a4:"Oui. Écrivez à info@purcarbon.co pour toute question sur les produits, les commandes ou les retours.",
+fam_k:"La famille PURCARBON",fam_t:"Une expertise.<br><em>Plus de possibilités.</em>",
+fam_p:"Coco Paw est notre première gamme, dédiée au bien-être animal et au soin de leur environnement. Trois autres gammes sont en développement, chacune explorant une application différente de notre expertise.",
+fam_note:"Coco Aqua, Coco Beauty et Coco Home sont en développement et ne sont pas offerts à l'achat. Aucune date de lancement n'est annoncée.",fam_cta:"Découvrir Coco Paw",
+avail:"Disponible",indev:"En développement",fam0:"Soin de la litière et odeurs d'animaux.",fam1:"Filtration de l'eau.",fam2:"Soins du corps et hygiène.",fam3:"Air et odeurs de la maison.",
+jr_k:"Le journal de la fraîcheur",jr_t:"Un peu de savoir-faire <em>va loin.</em>",jr_all:"Explorer le journal ↗",read:"Lire l'article ↗",
+j1k:"Entretien de la litière",j1t:"À quelle fréquence nettoyer la litière de votre chat?",j1p:"Un horaire pratique pour ramasser, changer la litière et laver le bac, avec des ajustements pour les foyers de plusieurs chats.",
+j2k:"Charbon actif",j2t:"Litière sans parfum : ce que ça veut vraiment dire",j2p:"Comprendre la différence entre ajouter un parfum et utiliser du charbon actif poreux dans votre routine de litière.",
+j3t:"Une routine de litière simple pour une maison plus fraîche",j3p:"Une routine pratique en trois étapes pour nettoyer le bac, utiliser Coco Paw et garder un entretien régulier.",
+out_k:"Votre routine, en trois gestes",out_t:"Saupoudrez. Mélangez. <em>C'est tout.</em>",st1:"Commencez avec une litière propre dans le bac.",st2:"Saupoudrez Coco Paw sur la litière.",st3:"Mélangez délicatement, selon l'étiquette.",sprinkle:"Saupoudrer encore",
+acct_t:"Compte client",acct_p:"Consultez vos commandes et gérez vos abonnements avec le courriel utilisé lors de l'achat.",acct_cta:"Compte client ↗",
+part_t:"Devenez partenaire",part_p:"Vous créez du contenu ou partagez notre intérêt pour les animaux et leur environnement? Parlez-nous de votre idée.",part_cta:"Devenir partenaire ↗",
+demo:"Refonte conceptuelle — démo, pas la boutique en ligne.",preview:"<b>●</b> Aperçu conceptuel · pas la boutique officielle",
+cat_hero:"Psst. Descends, je te montre ce qu'il y a dedans.",cat_benefits:"Sans parfum. Mon nez te remercie.",cat_offer:"Cinq sachets. Le cinquième est offert.",
+cat_formats:"Nouveau? Commence par un. Prévoyant? Prends-en quatre.",cat_gallery:"Belles photos. J'y serais, si on me l'avait demandé.",cat_paws:"Des pattes blanches. Mes préférées.",
+cat_faq:"Des questions? J'ai neuf vies pour y répondre.",cat_family:"Paw est déjà là. Les autres mijotent encore.",cat_journal:"De la lecture pour humains.",
+ugc_k:"De vrais foyers, de vrais chats",ugc_t:"Coco Paw, <em>dans leurs mots.</em>",ugc_rev:"21 avis",ugc_snd:"🔇 Son coupé",ugc_snd_on:"🔊 Son activé",cat_ugc:"Mes amis, chez eux. Touche une vidéo pour le son.",cat_outro:"Regarde bien.",cat_outro2:"Saupoudré, mélangé. Approuvé.",cat_foot:"Merci de ta visite. La prochaine fois, apporte des gâteries.",cat_click:"Mrrp?"
+}};
+let lang=localStorage.getItem('pc-lang')||((navigator.language||'').startsWith('fr')?'fr':'en');
+let three=null;
+function applyLang(){
+  document.documentElement.lang=lang;
+  $$('[data-i18n]').forEach(el=>{const v=T[lang][el.dataset.i18n]; if(v!=null) el.innerHTML=v;});
+  $('#langBtn').innerHTML=lang==='en'?'<b>EN</b>&nbsp;/ FR':'EN /&nbsp;<b>FR</b>';
+  $('#sndBtn span').textContent=T[lang][Snd.on?'snd_on':'snd_off'];
+  three?.refreshBubble(); placeKnob(); tick();
+}
+$('#langBtn').onclick=()=>{lang=lang==='en'?'fr':'en';localStorage.setItem('pc-lang',lang);applyLang();};
+
+/* ---------- sound (synth, off by default) ---------- */
+const Snd={ctx:null,on:false,master:null,wet:null,lastDrop:0,noteT:null,
+  init(){const c=this.ctx=new (window.AudioContext||window.webkitAudioContext)();
+    this.master=c.createGain();this.master.gain.value=0;
+    const tone=c.createBiquadFilter();tone.type='lowpass';tone.frequency.value=2200;this.master.connect(tone).connect(c.destination);
+    /* warm room: generated reverb tail */
+    const len=c.sampleRate*3,ir=c.createBuffer(2,len,c.sampleRate);
+    for(let ch=0;ch<2;ch++){const d=ir.getChannelData(ch);for(let i=0;i<len;i++)d[i]=(Math.random()*2-1)*Math.pow(1-i/len,3);}
+    const verb=c.createConvolver();verb.buffer=ir;this.wet=c.createGain();this.wet.gain.value=.55;this.wet.connect(verb).connect(this.master);
+    this.dry=c.createGain();this.dry.gain.value=.7;this.dry.connect(this.master);
+    /* soft Fmaj9 pad that slowly breathes */
+    const padF=c.createBiquadFilter();padF.type='lowpass';padF.frequency.value=650;padF.connect(this.dry);padF.connect(this.wet);
+    const lfo=c.createOscillator(),lfoG=c.createGain();lfo.frequency.value=.07;lfoG.gain.value=220;lfo.connect(lfoG).connect(padF.frequency);lfo.start();
+    [87.3,174.6,220,261.6,329.6,392].forEach((fr,i)=>{const o=c.createOscillator(),g=c.createGain();o.type='sine';o.frequency.value=fr;o.detune.value=(i%2?4:-4);
+      g.gain.value=i?.018:.03;const sw=c.createOscillator(),swG=c.createGain();sw.frequency.value=.05+i*.013;swG.gain.value=.008;sw.connect(swG).connect(g.gain);sw.start();
+      o.connect(g).connect(padF);o.start();});},
+  toggle(){if(!this.ctx)this.init();this.on=!this.on;if(this.ctx.state==='suspended')this.ctx.resume();
+    this.master.gain.setTargetAtTime(this.on?.4:0,this.ctx.currentTime,.8);
+    clearTimeout(this.noteT);if(this.on)this.music();
+    $('#sndBtn').setAttribute('aria-pressed',this.on);$('#sndBtn span').textContent=T[lang][this.on?'snd_on':'snd_off'];},
+  /* music-box note: sine + soft octave, long gentle decay into the reverb */
+  bell(fr,vol=.05,when=0){if(!this.on)return;const c=this.ctx,n=c.currentTime+when;
+    [[fr,1],[fr*2,.25],[fr*3,.06]].forEach(([f,a])=>{const o=c.createOscillator(),g=c.createGain();o.type='sine';o.frequency.value=f;
+      g.gain.setValueAtTime(0,n);g.gain.linearRampToValueAtTime(vol*a,n+.012);g.gain.exponentialRampToValueAtTime(.0001,n+2.2);
+      o.connect(g);g.connect(this.dry);g.connect(this.wet);o.start(n);o.stop(n+2.3);});},
+  music(){const P=[349.2,392,440,523.3,587.3,698.5];this.bell(P[Math.floor(Math.random()*P.length)],.035);
+    if(Math.random()<.35)this.bell(P[Math.floor(Math.random()*3)]/2,.03,.18);
+    this.noteT=setTimeout(()=>this.on&&this.music(),2200+Math.random()*2600);},
+  /* soft water-drop when a molecule gets caught (rate limited) */
+  pop(){if(!this.on)return;const now=this.ctx.currentTime;if(now-this.lastDrop<.14)return;this.lastDrop=now;
+    const P=[1046.5,1174.7,1396.9,1568];this.bell(P[Math.floor(Math.random()*P.length)],.012);},
+  /* purr: filtered noise pulsing ~24 times a second */
+  meow(){if(!this.on)return;const c=this.ctx,n=c.currentTime,len=c.sampleRate*1.6,b=c.createBuffer(1,len,c.sampleRate),d=b.getChannelData(0);
+    for(let i=0;i<len;i++)d[i]=Math.random()*2-1;const src=c.createBufferSource();src.buffer=b;
+    const lp=c.createBiquadFilter();lp.type='lowpass';lp.frequency.value=260;const am=c.createGain();am.gain.value=.5;
+    const lfo=c.createOscillator(),lg=c.createGain();lfo.frequency.value=24;lg.gain.value=.5;lfo.connect(lg).connect(am.gain);
+    const env=c.createGain();env.gain.setValueAtTime(0,n);env.gain.linearRampToValueAtTime(.5,n+.25);env.gain.linearRampToValueAtTime(.5,n+1.1);env.gain.linearRampToValueAtTime(0,n+1.55);
+    src.connect(lp).connect(am).connect(env).connect(this.dry);lfo.start(n);src.start(n);lfo.stop(n+1.6);src.stop(n+1.6);
+    this.bell(523.3,.03,.1);this.bell(659.3,.025,.35);}
+};
+$('#sndBtn').onclick=()=>Snd.toggle();
+
+/* ---------- scroll ---------- */
+gsap.registerPlugin(ScrollTrigger);
+let lenis=null;
+if(!reduce){lenis=new Lenis({lerp:.09});lenis.on('scroll',ScrollTrigger.update);gsap.ticker.add(t=>lenis.raf(t*1000));gsap.ticker.lagSmoothing(0);}
+$$('a[href^="#"]').forEach(a=>a.addEventListener('click',e=>{const el=$(a.getAttribute('href'));if(!el)return;e.preventDefault();
+  const y=a.getAttribute('href')==='#science'?el.offsetTop+1:el.offsetTop;lenis?lenis.scrollTo(y,{duration:1.6}):scrollTo({top:y,behavior:'smooth'});}));
+
+const mouse={x:0,y:0};
+const cur=$('.cur');let cx=innerWidth/2,cy=innerHeight/2,tx=cx,ty=cy;
+addEventListener('pointermove',e=>{tx=e.clientX;ty=e.clientY;mouse.x=tx/innerWidth*2-1;mouse.y=-(ty/innerHeight*2-1);cur.classList.toggle('big',!!e.target.closest('a,button,summary,.strip'));});
+gsap.ticker.add(()=>{cx+=(tx-cx)*.2;cy+=(ty-cy)*.2;cur.style.transform=`translate(${cx}px,${cy}px)`;});
+
+const dive={p:0,active:false};
+ScrollTrigger.create({trigger:'#science',start:'top top',end:'bottom bottom',onUpdate:s=>{dive.p=s.progress;dive.active=s.isActive;},onToggle:s=>{dive.active=s.isActive;dive.p=s.progress;}});
+$$('[data-sec]').forEach(sec=>ScrollTrigger.create({trigger:sec,start:'top 55%',end:'bottom 55%',onToggle:s=>{if(s.isActive)three?.activate(sec.dataset.sec);}}));
+
+const sm=(a,b,x)=>{const t=Math.min(1,Math.max(0,(x-a)/(b-a)));return t*t*(3-2*t);};
+const steps=$$('.step'),RANGES=[[0,.17],[.21,.44],[.47,.7],[.73,.95]];
+gsap.ticker.add(()=>{if(document.body.classList.contains('no-3d'))return;const p=dive.p;
+  steps.forEach((el,i)=>{const [a,b]=RANGES[i];const o=(i===0?1:sm(a,a+.04,p))*(1-sm(b-.035,b,p));el.style.opacity=o;el.style.transform=`translateY(${(1-o)*24}px)`;el.style.pointerEvents=o>.5?'auto':'none';});
+  $('#prog').style.height=(p*100)+'%';});
+
+$$('[data-reveal]').forEach(el=>gsap.from(el,{y:40,opacity:0,duration:1,ease:'power3.out',scrollTrigger:{trigger:el,start:'top 88%'}}));
+
+/* ---------- countdown (ends Jan 6 2027, end of day Montréal time) ---------- */
+const END=new Date('2027-01-06T23:59:59-05:00').getTime();
+function tick(){const d=END-Date.now();if(d<=0){$('#cd').innerHTML=`<span>${T[lang].cd_end}</span>`;return;}
+  const s=Math.floor(d/1000),pad=n=>String(n).padStart(2,'0');
+  $('#cdD').textContent=Math.floor(s/86400);$('#cdH').textContent=pad(Math.floor(s%86400/3600));$('#cdM').textContent=pad(Math.floor(s%3600/60));$('#cdS').textContent=pad(s%60);}
+setInterval(tick,1000);
+
+/* ---------- formats configurator ---------- */
+const V='https://purcarbon.co/products/coco-paw-cat-litter-deodorizer?variant=';
+let fmt=4;
+function placeKnob(){const b=$('.seg button.on');if(!b)return;const k=$('.seg .knob');k.style.left=b.offsetLeft+'px';k.style.width=b.offsetWidth+'px';}
+function setFmt(n){fmt=n;$$('.seg button').forEach(b=>b.classList.toggle('on',+b.dataset.n===n));
+  $('#fmtP').dataset.i18n=n===1?'fmt1_p':'fmt4_p';$('#fmtCtaT').dataset.i18n=n===1?'fmt_cta1':'fmt_cta4';
+  $('#fmtCta').href=V+(n===1?'54307905175736':'54480320823480');$('#fmtN').textContent=n;
+  $('#fmtW').innerHTML=n===1?'181 g <small>0.40 lb</small>':'724 g <small>1.60 lb</small>';$('#fmtB').textContent=n===1?'—':'+1';
+  $('#fmtHint').style.opacity=n===4?1:0;applyLang();three?.setFmt(n);}
+$$('.seg button').forEach(b=>b.onclick=()=>setFmt(+b.dataset.n));
+
+/* gallery drag (mouse only; touch keeps native scroll) */
+const strip=$('.strip');let dragX=null,sl=0;
+strip.addEventListener('pointerdown',e=>{if(e.pointerType!=='mouse')return;dragX=e.clientX;sl=strip.scrollLeft;strip.setPointerCapture(e.pointerId);strip.style.cursor='grabbing';});
+strip.addEventListener('pointermove',e=>{if(dragX!=null)strip.scrollLeft=sl-(e.clientX-dragX);});
+['pointerup','pointercancel'].forEach(ev=>strip.addEventListener(ev,()=>{dragX=null;strip.style.cursor='';}));
+$('#pourBtn').onclick=()=>three?.pour();
+
+/* ---------- UGC coverflow: centre video plays muted while the section is on screen ---------- */
+const vcards=$$('.vcard');let vi=0,vMuted=true,ugcIn=false;
+function flow(){const n=vcards.length;
+  vcards.forEach((c,i)=>{let o=i-vi;if(o>n/2)o-=n;if(o<-n/2)o+=n;const a=Math.abs(o),v=c.querySelector('video');
+    c.style.transform=`translateX(calc(-50% + ${o*62}%)) translateZ(${-a*170}px) rotateY(${-o*22}deg)`;
+    c.style.opacity=a>2?0:1-a*.15;c.style.zIndex=10-a;c.style.filter=a?`brightness(${.6-a*.1})`:'none';c.style.pointerEvents=a>2?'none':'auto';
+    c.classList.toggle('on',a===0);c.querySelector('.vsnd').textContent=vMuted?'🔇':'🔊';
+    if(a===0&&ugcIn){v.muted=vMuted;v.play().catch(()=>{});}else if(!v.paused)v.pause();});
+  $('#vIdx').textContent=`${vi+1} / ${n}`;
+  $('#muteV span').dataset.i18n=vMuted?'ugc_snd':'ugc_snd_on';$('#muteV span').innerHTML=T[lang][vMuted?'ugc_snd':'ugc_snd_on'];$('#muteV').setAttribute('aria-pressed',!vMuted);}
+const goV=d=>{vi=(vi+d+vcards.length)%vcards.length;flow();};
+vcards.forEach((c,i)=>{c.onclick=()=>{if(i===vi){vMuted=!vMuted;flow();}else{vi=i;flow();}};c.querySelector('video').onended=()=>goV(1);});
+$('#prevV').onclick=()=>goV(-1);$('#nextV').onclick=()=>goV(1);$('#muteV').onclick=()=>{vMuted=!vMuted;flow();};
+$('.flow').addEventListener('keydown',e=>{if(e.key==='ArrowLeft')goV(-1);if(e.key==='ArrowRight')goV(1);});
+{let sx=null;const fl=$('.flow');fl.addEventListener('pointerdown',e=>{sx=e.clientX;});fl.addEventListener('pointerup',e=>{if(sx!=null&&Math.abs(e.clientX-sx)>40)goV(e.clientX<sx?1:-1);sx=null;});}
+ScrollTrigger.create({trigger:'#ugc',start:'top 70%',end:'bottom 30%',onToggle:s=>{ugcIn=s.isActive;flow();}});
+flow();
+
+
+/* =================================================================== */
+/*                               3D                                    */
+/* =================================================================== */
+function init3D(){
+  const V3=THREE.Vector3;
+  const canvas=$('#gl');
+  const renderer=new THREE.WebGLRenderer({canvas,antialias:!isMobile,alpha:true,powerPreference:'high-performance'});
+  renderer.setPixelRatio(Math.min(devicePixelRatio,isMobile?1.5:2));
+  renderer.setSize(innerWidth,innerHeight);
+  renderer.toneMapping=THREE.ACESFilmicToneMapping;
+  const scene=new THREE.Scene();
+  scene.environment=new THREE.PMREMGenerator(renderer).fromScene(new RoomEnvironment(),.04).texture;
+  scene.environmentIntensity=.6;
+  const cam=new THREE.PerspectiveCamera(35,innerWidth/innerHeight,.05,300);cam.position.set(0,0,8);
+  const main=new THREE.Group(),tun=new THREE.Group();scene.add(main,tun);
+  tun.position.set(0,0,-1000);tun.visible=false;
+  main.add(new THREE.HemisphereLight(0xfff4e1,0x15281e,.9));
+  const key=new THREE.DirectionalLight(0xfff4e1,2.2);key.position.set(4,6,7);main.add(key);
+  const rim=new THREE.DirectionalLight(0x9dd520,3);rim.position.set(-5,3,-4);main.add(rim);
+  const rim2=new THREE.DirectionalLight(0xe8c480,1.4);rim2.position.set(5,-2,-3);main.add(rim2);
+
+  /* viewport mapping: layouts are authored for a 16:9 desktop, then squeezed */
+  const portrait=()=>cam.aspect<.95;
+  const vp=(z=0)=>{const hh=Math.tan(THREE.MathUtils.degToRad(cam.fov/2))*(8-z);return {hh,hw:hh*cam.aspect};};
+  const K=()=>{const {hw}=vp();return portrait()?Math.min(.62,hw/2.3):Math.min(1,hw/4.3);};
+  const M=(x,y,z)=>{const {hh,hw}=vp(z);return portrait()?new V3(x*.05,y*.42+hh*.3,z):new V3(x*Math.min(1,hw/4.48),y,z);};
+
+  const nz=(x,y,z)=>Math.sin(x*1.7+Math.sin(y*2.3))*Math.sin(y*1.3+Math.sin(z*1.9))*Math.sin(z*1.1+Math.sin(x*2.7));
+  function rockGeo(r,detail,amp){const g=new THREE.IcosahedronGeometry(r,detail),p=g.attributes.position,v=new V3();
+    for(let i=0;i<p.count;i++){v.fromBufferAttribute(p,i).normalize();const d=1+amp*nz(v.x*2.1+1,v.y*2.1,v.z*2.1)+amp*.5*nz(v.x*5,v.y*5+2,v.z*5);p.setXYZ(i,v.x*r*d,v.y*r*d,v.z*r*d);}
+    g.computeVertexNormals();return g;}
+  const carbonMat=new THREE.MeshStandardMaterial({color:0x232021,roughness:.5,metalness:.4,flatShading:true});
+  function glowTex(){const c=document.createElement('canvas');c.width=c.height=128;const x=c.getContext('2d'),g=x.createRadialGradient(64,64,0,64,64,64);
+    g.addColorStop(0,'rgba(255,255,255,.9)');g.addColorStop(.35,'rgba(255,255,255,.25)');g.addColorStop(1,'rgba(255,255,255,0)');x.fillStyle=g;x.fillRect(0,0,128,128);return new THREE.CanvasTexture(c);}
+  function labelTex(front){const c=document.createElement('canvas');c.width=512;c.height=692;const x=c.getContext('2d');
+    x.fillStyle='#1b1819';x.fillRect(0,0,512,692);x.fillStyle='#9dd520';x.fillRect(0,610,512,82);x.textAlign='center';
+    x.fillStyle='#f6e9d4';x.font='800 64px Archivo, Arial';x.fillText('PURCARBON',256,front?170:150);
+    x.fillStyle='#9dd520';x.font='700 30px Archivo, Arial';x.fillText(front?'COCO PAW':'MADE IN CANADA',256,front?228:208);
+    x.fillStyle='#f6e9d4';x.font='400 26px Archivo, Arial';
+    (front?['Cat litter deodorizer','Coconut-shell activated carbon','181 g · 0.40 lb']:['No added fragrance','Coconut-shell activated carbon','Montréal']).forEach((s,i)=>x.fillText(s,256,330+i*50));
+    const t=new THREE.CanvasTexture(c);t.colorSpace=THREE.SRGBColorSpace;return t;}
+
+  /* ---- pouches (front = real pouch photo, cropped; falls back to a drawn label) ---- */
+  const pouchGeo=(()=>{const w=1.48,h=2,g=new THREE.BoxGeometry(w,h,1,28,40,4),p=g.attributes.position;
+    for(let i=0;i<p.count;i++){const x=p.getX(i),y=p.getY(i),z=p.getZ(i),u=Math.abs(x)/(w/2),v=(y+h/2)/h;
+      const T=THREE.MathUtils.lerp(.46,.05,Math.pow(sm(0,1,v),.75));           // gusseted bottom -> flat seal on top
+      const P=Math.max(.05,1-Math.pow(u,3.4));                                    // pillow: thin side seals
+      const seal=v>.9?THREE.MathUtils.lerp(1,.2,(v-.9)/.1):1;
+      p.setXYZ(i,x*(1+.035*(1-v)),y,z*T*P*seal*(1-.12*Math.pow(2*v-1,4)));}
+    g.computeVertexNormals();return g;})();
+  const crimpTex=(()=>{const c=document.createElement('canvas');c.width=256;c.height=16;const x=c.getContext('2d');x.fillStyle='#1b1819';x.fillRect(0,0,256,16);x.fillStyle='#2e2a2b';for(let i=0;i<256;i+=4)x.fillRect(i,0,2,16);const t=new THREE.CanvasTexture(c);t.colorSpace=THREE.SRGBColorSpace;return t;})();
+  const sealGeo=new RoundedBoxGeometry(1.5,.13,.045,2,.015),zipGeo=new RoundedBoxGeometry(1.36,.025,.07,2,.01);
+  const sealMat=new THREE.MeshPhysicalMaterial({map:crimpTex,roughness:.5,clearcoat:.4});
+  const sideMat=new THREE.MeshPhysicalMaterial({color:0x1b1819,roughness:.42,clearcoat:.6,clearcoatRoughness:.3});
+  const frontMat=new THREE.MeshPhysicalMaterial({map:labelTex(true),roughness:.4,clearcoat:.75,clearcoatRoughness:.22});
+  const backMat=new THREE.MeshPhysicalMaterial({map:labelTex(false),roughness:.45,clearcoat:.6,clearcoatRoughness:.3});
+  new THREE.TextureLoader().setCrossOrigin('anonymous').load(POUCH_IMG,t=>{t.colorSpace=THREE.SRGBColorSpace;t.repeat.set(.6,.86);t.offset.set(.2,.07);t.anisotropy=8;frontMat.map=t;frontMat.needsUpdate=true;},undefined,()=>{});
+  const pouches=[];
+  for(let i=0;i<5;i++){const h=new THREE.Group(),m=new THREE.Mesh(pouchGeo,[sideMat,sideMat,sideMat,sideMat,frontMat,backMat]);const sl=new THREE.Mesh(sealGeo,sealMat);sl.position.y=.935;const zp=new THREE.Mesh(zipGeo,sideMat);zp.position.y=.858;m.add(sl,zp);h.add(m);h.userData.m=m;h.scale.setScalar(.001);h.position.set(0,-6,0);main.add(h);pouches.push(h);}
+  const glow=new THREE.Sprite(new THREE.SpriteMaterial({map:glowTex(),color:0x9dd520,blending:THREE.AdditiveBlending,transparent:true,depthWrite:false,opacity:0}));
+  glow.scale.set(4.2,4.2,1);glow.position.z=-.4;pouches[4].add(glow);
+  const shadowMat=new THREE.MeshBasicMaterial({map:glow.material.map,color:0x000000,transparent:true,opacity:.5,depthWrite:false});
+  const blob=()=>{const m=new THREE.Mesh(new THREE.PlaneGeometry(1,1),shadowMat.clone());m.rotation.x=-Math.PI/2;return m;};
+  const pShadows=pouches.map(()=>{const m=blob();main.add(m);return m;});
+
+  /* ---- offer crate ---- */
+  const box=new THREE.Group();const kraft=new THREE.MeshStandardMaterial({color:0xe8c480,roughness:.75});
+  [[3.6,.08,1,0,.04,0],[3.6,.9,.06,0,.45,-.5],[3.6,.42,.06,0,.21,.5],[.06,.9,1,-1.8,.45,0],[.06,.9,1,1.8,.45,0]].forEach(a=>{const m=new THREE.Mesh(new RoundedBoxGeometry(a[0],a[1],a[2],2,.02),kraft);m.position.set(a[3],a[4],a[5]);box.add(m);});
+  box.scale.setScalar(.001);main.add(box);
+
+  /* ---- litter box ---- */
+  const lit=new THREE.Group();lit.rotation.set(.32,-.25,0);lit.scale.setScalar(.001);main.add(lit);
+  const W=2.5,H=.6,D=1.5,TOP=.45;const tray=new THREE.MeshStandardMaterial({color:0x386021,roughness:.4});
+  [[W,.08,D,0,.04,0],[W,H,.08,0,H/2,-D/2],[W,H,.08,0,H/2,D/2],[.08,H,D,-W/2,H/2,0],[.08,H,D,W/2,H/2,0]].forEach(a=>{const m=new THREE.Mesh(new RoundedBoxGeometry(a[0],a[1],a[2],2,.03),tray);m.position.set(a[3],a[4],a[5]);lit.add(m);});
+  const fillP=new THREE.Mesh(new THREE.BoxGeometry(W-.12,.04,D-.12),new THREE.MeshStandardMaterial({color:0xe3d2b4,roughness:1}));fillP.position.y=TOP-.04;lit.add(fillP);
+  const LN=isMobile?300:700,litI=new THREE.InstancedMesh(new THREE.IcosahedronGeometry(.045,0),new THREE.MeshStandardMaterial({roughness:.9,flatShading:true}),LN);
+  const o3=new THREE.Object3D(),col=new THREE.Color();
+  for(let i=0;i<LN;i++){o3.position.set((Math.random()-.5)*(W-.2),TOP-Math.random()*.05,(Math.random()-.5)*(D-.2));o3.rotation.set(Math.random()*6,Math.random()*6,0);o3.scale.setScalar(.7+Math.random()*.8);o3.updateMatrix();litI.setMatrixAt(i,o3.matrix);litI.setColorAt(i,col.set(0xf6e9d4).offsetHSL(0,0,(Math.random()-.5)*.14));}
+  lit.add(litI);
+  const PN=isMobile?90:180,pourI=new THREE.InstancedMesh(rockGeo(.05,0,.25),carbonMat,PN);pourI.frustumCulled=false;lit.add(pourI);
+  const pd=[...Array(PN)].map(()=>({p:new V3(),v:new V3(),live:false,land:false,r:new THREE.Euler()}));
+  const hideAll=()=>{o3.scale.setScalar(0);o3.updateMatrix();for(let i=0;i<PN;i++)pourI.setMatrixAt(i,o3.matrix);pourI.instanceMatrix.needsUpdate=true;};hideAll();
+
+  /* ---- family orbit ---- */
+  const fam=new THREE.Group();fam.scale.setScalar(.001);main.add(fam);
+  const famTilt=new THREE.Group();famTilt.rotation.set(.35,0,-.12);fam.add(famTilt);
+  const famCore=new THREE.Mesh(rockGeo(.55,2,.18),carbonMat);famTilt.add(famCore);
+  const ring=new THREE.Mesh(new THREE.TorusGeometry(1.75,.006,6,160),new THREE.MeshBasicMaterial({color:0x9dd520,transparent:true,opacity:.35}));ring.rotation.x=Math.PI/2;famTilt.add(ring);
+  const famG=[0,1,2,3].map(i=>{const m=new THREE.Mesh(rockGeo(i?.22:.3,1,.2),i?new THREE.MeshStandardMaterial({color:0x3a3536,emissive:0xe8c480,emissiveIntensity:.08,roughness:.6,flatShading:true,transparent:true,opacity:.55}):new THREE.MeshStandardMaterial({color:0x2a3a12,emissive:0x9dd520,emissiveIntensity:.9,roughness:.4,flatShading:true}));famTilt.add(m);return m;});
+  const famGlow=new THREE.Sprite(new THREE.SpriteMaterial({map:glow.material.map,color:0x9dd520,blending:THREE.AdditiveBlending,transparent:true,depthWrite:false,opacity:.8}));famGlow.scale.set(1.6,1.6,1);famG[0].add(famGlow);
+
+  /* ---- carbon granules orbiting the focus ---- */
+  const FN=isMobile?36:80,field=new THREE.InstancedMesh(rockGeo(.07,1,.3),carbonMat,FN);field.frustumCulled=false;main.add(field);
+  const fd=[...Array(FN)].map(()=>({r:2.1+Math.random()*1.5,a:Math.random()*6.28,y:(Math.random()-.5)*2.8,sp:(.05+Math.random()*.1)*(Math.random()<.5?-1:1),s:.35+Math.random()*.65,rx:Math.random()*6}));
+  const focus=new V3(1.9,0,0),focusT=new V3(1.9,0,0);let fieldVis=0;
+
+  /* ---- science rock ---- */
+  const rock=new THREE.Mesh(rockGeo(1,4,.16),new THREE.MeshStandardMaterial({color:0x262223,roughness:.45,metalness:.45,flatShading:true}));rock.scale.setScalar(.001);main.add(rock);
+
+  /* ---- cat guide (stylised, built from primitives) ---- */
+  const cat=(()=>{const g=new THREE.Group();
+    const fur=new THREE.MeshPhysicalMaterial({color:0x29242a,roughness:.6,sheen:1,sheenColor:new THREE.Color(0x56664a),sheenRoughness:.45,flatShading:true});
+    const fluff=new THREE.MeshPhysicalMaterial({color:0x3a3437,roughness:.7,sheen:1,sheenColor:new THREE.Color(0x6b7a5a),flatShading:true});
+    const gold=new THREE.MeshStandardMaterial({color:0xe8c480,roughness:.35,metalness:.5,flatShading:true});
+    const pink=new THREE.MeshStandardMaterial({color:0xd9a48a,roughness:.6,flatShading:true});
+    const lime=new THREE.MeshStandardMaterial({color:0x9dd520,roughness:.4,emissive:0x2c4006});
+    const eyeM=new THREE.MeshBasicMaterial({color:0x9dd520,toneMapped:false}),pupM=new THREE.MeshBasicMaterial({color:0x0b0a0a}),hiM=new THREE.MeshBasicMaterial({color:0xffffff,toneMapped:false});
+    const mk=(geo,mat,x,y,z,sx,sy,sz,par)=>{const m=new THREE.Mesh(geo,mat);m.position.set(x,y,z);m.scale.set(sx,sy,sz);par.add(m);return m;};
+    const shadow=blob();shadow.position.y=.01;shadow.scale.set(1.5,1.1,1);g.add(shadow);
+    const body=new THREE.Group();g.add(body);
+    mk(new THREE.IcosahedronGeometry(.42,2),fur,0,.5,0,.95,1.15,1,body);
+    mk(new THREE.IcosahedronGeometry(.22,1),fluff,0,.66,.27,1.25,1.05,.75,body);
+    const hip=new THREE.IcosahedronGeometry(.27,2);mk(hip,fur,.24,.26,-.1,1,.9,1.15,body);mk(hip,fur,-.24,.26,-.1,1,.9,1.15,body);
+    const bp=new THREE.IcosahedronGeometry(.1,1);mk(bp,fur,.31,.04,.14,1,.5,1.5,body);mk(bp,fur,-.31,.04,.14,1,.5,1.5,body);
+    const legGeo=new THREE.CylinderGeometry(.078,.066,.5,7);legGeo.translate(0,-.25,0);const pawGeo=new THREE.IcosahedronGeometry(.088,1);
+    const legs=[-.15,.15].map(x=>{const pv=new THREE.Group();pv.position.set(x,.55,.24);body.add(pv);mk(legGeo,fur,0,0,0,1,1,1,pv);mk(pawGeo,fur,0,-.5,.03,1.1,.7,1.3,pv);return pv;});
+    const collar=mk(new THREE.TorusGeometry(.19,.032,8,28),lime,0,.87,.09,1,1,1,body);collar.rotation.x=1.3;
+    const tag=mk(new THREE.CylinderGeometry(.052,.052,.016,16),gold,0,.79,.29,1,1,1,body);tag.rotation.x=Math.PI/2-.3;
+    const head=new THREE.Group();head.position.set(0,1.02,.12);body.add(head);
+    mk(new THREE.IcosahedronGeometry(.33,2),fur,0,0,0,1.12,.95,1,head);
+    const cheek=new THREE.IcosahedronGeometry(.13,1);mk(cheek,fluff,.21,-.1,.1,1,.85,.9,head);mk(cheek,fluff,-.21,-.1,.1,1,.85,.9,head);
+    mk(new THREE.IcosahedronGeometry(.13,2),fur,0,-.1,.27,1.35,.8,.9,head);
+    const nose=mk(new THREE.ConeGeometry(.04,.035,3),pink,0,-.04,.385,1.2,1,.6,head);nose.rotation.set(Math.PI/2,0,Math.PI);
+    const earGeo=new THREE.ConeGeometry(.12,.27,4),inGeo=new THREE.ConeGeometry(.07,.18,4);
+    const ears=[-1,1].map(s=>{const e=new THREE.Group();e.position.set(.19*s,.27,0);e.rotation.z=-.32*s;head.add(e);mk(earGeo,fur,0,0,0,1,1,.55,e);mk(inGeo,pink,0,-.02,.035,1,1,.4,e);return e;});
+    const eyes=[-1,1].map(s=>{const e=new THREE.Group();e.position.set(.13*s,.04,.27);head.add(e);mk(new THREE.SphereGeometry(.064,16,12),eyeM,0,0,0,1,1,.6,e);mk(new THREE.SphereGeometry(.03,10,8),pupM,0,0,.036,.42,1.35,.5,e);mk(new THREE.SphereGeometry(.013,8,6),hiM,.022*s,.024,.05,1,1,1,e);return e;});
+    const wm=new THREE.LineBasicMaterial({color:0xf6e9d4,transparent:true,opacity:.55});
+    [-1,1].forEach(s=>[0,1,2].forEach(k=>head.add(new THREE.Line(new THREE.BufferGeometry().setFromPoints([new V3(.09*s,-.1,.33),new V3(.38*s,-.03-k*.06,.28)]),wm))));
+    const t0=new THREE.Group();t0.position.set(.06,.12,-.4);t0.rotation.x=-1.15;body.add(t0);
+    const tail=[];let par=t0;
+    for(let i=0;i<11;i++){const s=new THREE.Group();s.position.y=i?.1:0;par.add(s);const r=.085-i*.004;mk(new THREE.IcosahedronGeometry(r,1),fur,0,.05,0,1,1.3,1,s);tail.push(s);par=s;}
+    g.scale.setScalar(.001);main.add(g);
+    return {g,body,head,legs,ears,eyes,tail,shadow,moving:false,dir:1,blinkAt:2,earAt:3,tiltAt:4,tilt:0};})();
+
+  /* ---- pore tunnel (the inside of a granule) ---- */
+  const R=5,L=130;
+  const wallR=(a,z)=>{const x=Math.cos(a)*R,y=Math.sin(a)*R;return R*(1+.3*nz(x*.35,y*.35,z*.12)+.1*nz(x*1.3,y*1.3,z*.5));};
+  const path=z=>new THREE.Vector2(Math.sin(z*.045)*2.2,Math.cos(z*.035)*1.4);
+  const tg=new THREE.CylinderGeometry(R,R,L,isMobile?48:80,isMobile?160:260,true);tg.rotateX(-Math.PI/2);tg.translate(0,0,-L/2+5);
+  {const tp=tg.attributes.position;for(let i=0;i<tp.count;i++){const x=tp.getX(i),y=tp.getY(i),z=tp.getZ(i),a=Math.atan2(y,x),r=wallR(a,z),pc=path(z);tp.setXYZ(i,Math.cos(a)*r+pc.x,Math.sin(a)*r+pc.y,z);}tg.computeVertexNormals();}
+  tun.add(new THREE.Mesh(tg,new THREE.MeshStandardMaterial({color:0x2c2829,roughness:.7,metalness:.3,flatShading:true,side:THREE.BackSide})));
+  const PR=isMobile?140:320,poreRing=new THREE.InstancedMesh(new THREE.TorusGeometry(.42,.11,6,14),new THREE.MeshStandardMaterial({color:0x3b3536,roughness:.6,metalness:.3,flatShading:true}),PR);
+  const poreHole=new THREE.InstancedMesh(new THREE.CircleGeometry(.36,14),new THREE.MeshBasicMaterial({color:0x040404}),PR);
+  for(let i=0;i<PR;i++){const z=3-Math.random()*122,a=Math.random()*6.283,r=wallR(a,z)*.985,pc=path(z);
+    o3.position.set(Math.cos(a)*r+pc.x,Math.sin(a)*r+pc.y,z);o3.rotation.set(0,0,0);o3.scale.setScalar(.6+Math.random()*1.4);o3.lookAt(pc.x,pc.y,z);o3.updateMatrix();poreRing.setMatrixAt(i,o3.matrix);
+    o3.translateZ(.04);o3.updateMatrix();poreHole.setMatrixAt(i,o3.matrix);}
+  tun.add(poreRing,poreHole);
+  const molGeo=mergeGeometries([new THREE.SphereGeometry(.11,10,8),new THREE.SphereGeometry(.075,8,6).translate(.15,.06,0),new THREE.SphereGeometry(.075,8,6).translate(-.1,.11,.05)]);
+  const MN=isMobile?160:380,mol=new THREE.InstancedMesh(molGeo,new THREE.MeshBasicMaterial({toneMapped:false}),MN);mol.frustumCulled=false;tun.add(mol);
+  const ODOUR=new THREE.Color(0xe8c480),LIME=new THREE.Color(0x9dd520);
+  const md=[...Array(MN)].map(()=>{const z=-(4+Math.random()*112),a=Math.random()*6.283;return {z,a,fr:.4+Math.random()*2.4,ph:Math.random()*6,sp:.5+Math.random(),rw:wallR(a,z)*.9,c:0};});
+  md.forEach((_,i)=>mol.setColorAt(i,ODOUR));
+  const tl1=new THREE.PointLight(0xfff4e1,60,35,1.4),tl2=new THREE.PointLight(0x9dd520,90,40,1.4);tun.add(tl1,tl2,new THREE.HemisphereLight(0x9dd520,0x15281e,.35));
+  const fog=new THREE.Fog(0x0b120e,5,36),bgTun=new THREE.Color(0x0b120e);
+
+  /* ---- section layouts (desktop units; M()/K() adapt them) ---- */
+  const LAY={
+    hero:{a:[1.9,0,0],items:[{o:[0,.05,0],r:[0,-.35,0],s:1.25}]},
+    benefits:{a:[-2.3,0,0],items:[{o:[0,0,0],r:[0,.4,.05],s:1.15}]},
+    offer:{a:[2.2,-1.5,0],items:[0,1,2,3].map(i=>({o:[(i-1.5)*.82,.54,0],r:[0,0,0],s:.5})).concat([{o:[0,2.15,.7],r:[0,-.3,.12],s:.55}])},
+    f1:{a:[1.9,0,0],items:[{o:[0,0,0],r:[0,-.35,0],s:1.2}]},
+    f4:{a:[1.9,0,0],items:[0,1,2,3].map(i=>({o:[(i-1.5)*.8,0,-Math.abs(i-1.5)*.35],r:[0,-(i-1.5)*.2,0],s:.56}))},
+    outro:{a:[2,-1.75,0],items:[{o:[.3,2.2,.3],r:[0,-.3,0],s:.55}]},
+    none:{a:[0,0,0],items:[]}};
+  const CFG={
+    hero:{lay:'hero',cat:[.45,-2.1,.6,.55],focus:[1.9,0,0]},
+    science:{lay:'none'},
+    benefits:{lay:'benefits',cat:[-.75,-2.1,.6,.55],focus:[-2.3,0,0]},
+    offer:{lay:'offer',cat:[-.1,-2.1,.6,.5],box:1},
+    formats:{lay:'fmt',cat:[.1,-2.1,.6,.55],focus:[1.9,0,0]},
+    ugc:{lay:'none'},gallery:{lay:'none',corner:1},paws:{lay:'none',corner:1},faq:{lay:'none',corner:1},journal:{lay:'none',corner:1},foot:{lay:'none',corner:1},
+    family:{lay:'none',cat:[-.1,-2.1,.6,.55],fam:1},
+    outro:{lay:'outro',cat:[-.1,-1.95,.8,.6],lit:1,cam:[0,1.5,8],look:[0,-.35,0]}};
+  let cur='hero',fmtN=4,bubbleKey='cat_hero',bubbleOn=false,bubbleTimer=null;
+
+  function layout(name,instant,drop){const Ly=LAY[name],a=M(...Ly.a),ks=K(),d=instant?0:1.1;
+    pouches.forEach((h,i)=>{const it=Ly.items[i],tp=it?new V3(...it.o).multiplyScalar(ks).add(a):new V3(a.x,a.y-4,0),s=it?it.s*ks:.001,r=it?it.r:[0,0,0];
+      gsap.killTweensOf([h.position,h.rotation,h.scale]);
+      if(drop&&it&&!instant){gsap.set(h.scale,{x:s,y:s,z:s});gsap.set(h.position,{x:tp.x,z:tp.z});gsap.set(h.rotation,{x:r[0],y:r[1],z:(Math.random()-.5)*.8});
+        const dl=i===4?.8:.1+i*.11;gsap.fromTo(h.position,{y:tp.y+4.5},{y:tp.y,duration:i===4?1.2:.9,delay:dl,ease:i===4?'back.out(1.6)':'bounce.out'});gsap.to(h.rotation,{z:r[2],duration:.9,delay:dl});return;}
+      gsap.to(h.position,{x:tp.x,y:tp.y,z:tp.z,duration:d,ease:'power3.inOut'});gsap.to(h.rotation,{x:r[0],y:r[1],z:r[2],duration:d,ease:'power3.inOut'});gsap.to(h.scale,{x:s,y:s,z:s,duration:d*.9,ease:'power3.inOut'});});}
+  function show(g,on,anc,instant){const a=M(...anc),s=on?K():.001;gsap.to(g.position,{x:a.x,y:a.y,z:a.z,duration:instant?0:1,ease:'power3.inOut',overwrite:true});gsap.to(g.scale,{x:s,y:s,z:s,duration:instant?0:.9,ease:on?'back.out(1.4)':'power2.in',overwrite:true});}
+  function catTarget(){const c=CFG[cur];if(!c.cat&&!c.corner)return null;
+    if(portrait()){const {hh,hw}=vp(1);return c.corner?[hw-.38,-hh+.08,1,.3]:[-hw+.45,hh*.05,1,.32];}
+    if(c.corner){const {hh,hw}=vp(1.5);return [hw-.75,-hh+.1,1.5,.42];}
+    const p=M(c.cat[0],c.cat[1],c.cat[2]);return [p.x,p.y,p.z,c.cat[3]*K()];}
+  function moveCat(instant){const t=catTarget(),G=cat.g;
+    if(!t){gsap.to(G.scale,{x:.001,y:.001,z:.001,duration:.4,overwrite:true});setBubble(null);return;}
+    if(G.scale.x<.01||instant){G.position.set(t[0],t[1],t[2]);gsap.to(G.scale,{x:t[3],y:t[3],z:t[3],duration:instant?0:.7,ease:'back.out(2)',overwrite:true});cat.moving=false;setBubble('cat_'+cur);return;}
+    const dist=G.position.distanceTo(new V3(t[0],t[1],t[2]));if(dist<.05){setBubble('cat_'+cur);return;}
+    cat.moving=true;cat.dir=Math.sign(t[0]-G.position.x)||1;setBubble(null);
+    gsap.to(G.position,{x:t[0],y:t[1],z:t[2],duration:Math.min(2.2,.5+dist*.35),ease:'power1.inOut',overwrite:true,onComplete:()=>{cat.moving=false;setBubble('cat_'+cur);}});
+    gsap.to(G.scale,{x:t[3],y:t[3],z:t[3],duration:1,overwrite:true});}
+  const bubble=$('#bubble');
+  function setBubble(k){if(k&&portrait()&&k!=='cat_click')k=null;bubbleOn=!!k;if(k){bubbleKey=k;bubble.textContent=T[lang][k];}}
+  function activate(id,instant){if(!CFG[id])return;const changed=id!==cur;cur=id;const c=CFG[id];
+    layout(c.lay==='fmt'?(fmtN===1?'f1':'f4'):c.lay,instant,id==='offer'&&changed&&!instant);
+    show(box,c.box,LAY.offer.a,instant);show(lit,c.lit,LAY.outro.a,instant);show(fam,c.fam,[1.9,0,0],instant);
+    if(c.focus)focusT.copy(M(...c.focus));moveCat(instant);
+    if(id==='outro'&&changed)setTimeout(()=>cur==='outro'&&pour(),1200);}
+
+  /* ---- pour: pouch tips over the litter box, granules fall in ---- */
+  let pouring=false,spawnUntil=0,spawned=0;
+  function pour(){if(pouring||cur!=='outro')return;pouring=true;hideAll();pd.forEach(q=>{q.live=false;q.land=false;});spawned=0;
+    const h=pouches[0];gsap.to(h.rotation,{z:2.35,duration:.7,ease:'power2.inOut',onComplete:()=>{spawnUntil=clock.elapsedTime+1.5;}});
+    gsap.to(h.rotation,{z:LAY.outro.items[0].r[2],duration:.8,delay:2.4,ease:'power2.inOut',onComplete:()=>{pouring=false;if(cur==='outro'){setBubble('cat_outro2');Snd.meow();}}});}
+
+  /* ---- click the cat ---- */
+  const ray=new THREE.Raycaster();
+  addEventListener('click',e=>{if(e.target.closest('a,button,summary,input,.strip,.flow'))return;ray.setFromCamera(new THREE.Vector2(mouse.x,mouse.y),cam);
+    if(cat.g.scale.x>.05&&ray.intersectObject(cat.g,true).length){Snd.meow();cat.tilt=.35;cat.tiltAt=clock.elapsedTime+.8;
+      const prev=bubbleKey;setBubble('cat_click');clearTimeout(bubbleTimer);bubbleTimer=setTimeout(()=>!cat.moving&&setBubble(prev),1600);}});
+
+  /* ---- loop ---- */
+  const clock=new THREE.Clock();const ms=new THREE.Vector2(),camT=new V3(0,0,8),lookT=new V3(),lookC=new V3();
+  let lastWorld='main',lastCount=0,lastPop=0,famVis=false;const countEl=$('#count'),flash=$('#flash'),freeTag=$('#freeTag'),famTags=$$('[data-fam]');
+  const tri=(x,c,w)=>Math.max(0,1-Math.abs(x-c)/w),tmp=new V3();
+  function place(el,v,on,dx=0,dy=0,ax='-50%',ay='-100%'){if(!on){el.style.opacity=0;el.classList.remove('on');return;}tmp.copy(v).project(cam);
+    const sx=(tmp.x*.5+.5)*innerWidth;if(ax==='0%'&&sx+dx+el.offsetWidth>innerWidth-8){dx=-dx;ax='-100%';}
+    el.style.transform=`translate(${sx+dx}px,${(-tmp.y*.5+.5)*innerHeight+dy}px) translate(${ax},${ay})`;el.style.opacity=1;el.classList.add('on');}
+
+  renderer.setAnimationLoop(()=>{
+    const dt=Math.min(clock.getDelta(),.05),t=clock.elapsedTime;ms.x+=(mouse.x-ms.x)*.06;ms.y+=(mouse.y-ms.y)*.06;
+    const p=dive.p,da=dive.active,inTun=da&&p>.19&&p<.97,world=inTun?'tun':'main';
+    main.visible=!inTun;tun.visible=inTun;scene.fog=inTun?fog:null;scene.background=inTun?bgTun:null;
+    flash.style.opacity=da?Math.max(tri(p,.19,.035),tri(p,.97,.03)):0;
+
+    if(inTun){
+      const d=sm(0,1,(p-.19)/.78)*112,pc=path(-d),pa=path(-d-7);
+      cam.position.set(pc.x+Math.sin(t*.7)*.25+ms.x*.6,pc.y+Math.cos(t*.5)*.2+ms.y*.4,-d).add(tun.position);
+      lookC.set(pa.x+ms.x*.8,pa.y+ms.y*.5,-d-7).add(tun.position);cam.lookAt(lookC);
+      tl1.position.set(pc.x,pc.y,-d+1);tl2.position.set(pa.x,pa.y,-d-9);
+      const gate=sm(.43,.5,p);let count=0;
+      for(let i=0;i<MN;i++){const m=md[i],pth=path(m.z),tgt=gate*sm(0,1,(d+10+m.z)/7);m.c+=(tgt-m.c)*Math.min(1,dt*4);if(m.c>.97)count++;
+        const w=1-m.c,aa=m.a+Math.sin(t*m.sp+m.ph)*.3*w;
+        o3.position.set(pth.x+THREE.MathUtils.lerp(Math.cos(aa)*m.fr,Math.cos(m.a)*m.rw,m.c),pth.y+THREE.MathUtils.lerp(Math.sin(aa)*m.fr,Math.sin(m.a)*m.rw,m.c)+Math.sin(t*m.sp*1.3+m.ph)*.25*w,m.z+Math.sin(t*.8+m.ph)*.3*w);
+        o3.rotation.set(t*m.sp*w+m.ph,t*.7*w+m.ph,0);o3.scale.setScalar(1+m.c*.2);o3.updateMatrix();mol.setMatrixAt(i,o3.matrix);mol.setColorAt(i,col.copy(ODOUR).lerp(LIME,m.c));}
+      mol.instanceMatrix.needsUpdate=true;mol.instanceColor.needsUpdate=true;      if(count>lastCount&&t-lastPop>.06){Snd.pop();lastPop=t;}lastCount=count;countEl.textContent=count;
+    }else{
+      const c=CFG[cur],cp=c.cam||[0,0,8],lk=c.look||[0,0,0];
+      camT.set(cp[0]+ms.x*.35,cp[1]+ms.y*.22,cp[2]);lookT.set(...lk);
+      const rp=M(1.4,0,0);let rockS=0;
+      if(cur==='science'&&p<.19){const e=sm(0,1,p/.19);camT.set(THREE.MathUtils.lerp(ms.x*.35,rp.x,e),THREE.MathUtils.lerp(ms.y*.22,rp.y,e),THREE.MathUtils.lerp(8,rp.z+2.6,e));lookT.lerpVectors(new V3(),rp,e);rockS=1.6*K();}
+      if(lastWorld!==world){cam.position.copy(camT);lookC.copy(lookT);}
+      cam.position.lerp(camT,cur==='science'?.25:.06);lookC.lerp(lookT,.08);cam.lookAt(lookC);
+      rock.position.copy(rp);rock.scale.setScalar(THREE.MathUtils.lerp(rock.scale.x,rockS||.001,.12));rock.rotation.y+=dt*.15;rock.rotation.x+=dt*.05;
+
+      pouches.forEach((h,i)=>{const m=h.userData.m;m.position.y=Math.sin(t*1.1+i)*.06;m.rotation.y=Math.sin(t*.5+i)*.12+(cur==='hero'||cur==='formats'?ms.x*.35:0);m.rotation.x=-ms.y*.1;});
+      glow.material.opacity+=((cur==='offer'?.75+Math.sin(t*3)*.2:0)-glow.material.opacity)*.08;
+
+      fieldVis+=((c.focus?1:0)-fieldVis)*.05;focus.lerp(focusT,.04);const ks=K();
+      for(let i=0;i<FN;i++){const f=fd[i],a=f.a+t*f.sp;o3.position.set(focus.x+Math.cos(a)*f.r*ks,focus.y+(f.y+Math.sin(t*.6+i)*.15)*ks,focus.z+Math.sin(a)*f.r*.6*ks);
+        o3.rotation.set(f.rx+t*.5,a,0);o3.scale.setScalar(f.s*fieldVis*ks+.0001);o3.updateMatrix();field.setMatrixAt(i,o3.matrix);}
+      field.instanceMatrix.needsUpdate=true;
+
+      if(fam.scale.x>.01){famG.forEach((g,i)=>{const a=t*.28+i*Math.PI/2;g.position.set(Math.cos(a)*1.75,Math.sin(t*.6+i)*.08,Math.sin(a)*1.75);g.rotation.y+=dt*.6;g.rotation.x+=dt*.3;});famCore.rotation.y+=dt*.2;}
+
+      if(pouring||spawned){const now=t;
+        if(now<spawnUntil){const k=Math.ceil(PN*dt/1.5);for(let j=0;j<k&&spawned<PN;j++){const q=pd[spawned++];q.live=true;q.land=false;
+          lit.worldToLocal(pouches[0].userData.m.localToWorld(q.p.set((Math.random()-.5)*.6,.95,0)));q.v.set((Math.random()-.5)*2.2,-.2,(Math.random()-.5)*1.4);q.r.set(Math.random()*6,Math.random()*6,0);}}
+        for(let i=0;i<spawned;i++){const q=pd[i];if(!q.land){q.v.y-=7*dt;q.p.addScaledVector(q.v,dt);
+            if(q.p.y<=TOP+.02){q.p.y=TOP+.02;q.p.x=Math.max(-W/2+.15,Math.min(W/2-.15,q.p.x));q.p.z=Math.max(-D/2+.15,Math.min(D/2-.15,q.p.z));q.land=true;if(Math.random()<.15)Snd.pop();}}
+          o3.position.copy(q.p);o3.rotation.copy(q.r);o3.scale.setScalar(1);o3.updateMatrix();pourI.setMatrixAt(i,o3.matrix);}
+        pourI.instanceMatrix.needsUpdate=true;}
+
+      /* cat life */
+      const mv=cat.moving,hop=mv?Math.abs(Math.sin(t*9)):0;
+      cat.body.position.y=hop*.22;cat.body.scale.set(1,1+Math.sin(t*2.1)*.012+(mv?(1-hop)*-.06:0),1);
+      cat.legs.forEach(l=>{l.rotation.x+=((mv?-.25-hop*.35:0)-l.rotation.x)*.25;});
+      cat.shadow.material.opacity=.5*(1-hop*.55);cat.shadow.scale.set(1.5*(1-hop*.25),1.1*(1-hop*.25),1);
+      cat.g.rotation.y+=((mv?cat.dir*1.1:ms.x*.25)-cat.g.rotation.y)*.1;
+      if(!mv&&t>cat.tiltAt){cat.tilt=Math.random()<.5?(Math.random()-.5)*.35:0;cat.tiltAt=t+2.5+Math.random()*4;}
+      cat.head.rotation.y+=((mv?0:ms.x*.6)-cat.head.rotation.y)*.1;cat.head.rotation.x+=((mv?.15:-ms.y*.35)-cat.head.rotation.x)*.1;cat.head.rotation.z+=(cat.tilt-cat.head.rotation.z)*.05;
+      cat.tail.forEach((s,i)=>{s.rotation.x=.17+(mv?.05:0);s.rotation.z=Math.sin(t*2-i*.42)*(.08+i*.018)+(i>8?Math.sin(t*6)*.15:0);});
+      if(t>cat.blinkAt){const b=t-cat.blinkAt,slow=cat.blinkAt%3<1;cat.eyes.forEach(e=>e.scale.y=b<(slow?.35:.12)?.1:1);if(b>(slow?.35:.12))cat.blinkAt=t+2+Math.random()*4;}
+      if(t>cat.earAt){cat.ears[Math.random()<.5?0:1].rotation.x=-.5;setTimeout(()=>cat.ears.forEach(e=>e.rotation.x=0),180);cat.earAt=t+3+Math.random()*5;}
+      /* soft ground shadows under free-standing pouches */
+      const shOn=cur==='hero'||cur==='benefits'||cur==='formats';
+      pouches.forEach((h,i)=>{const sh=pShadows[i],s=h.scale.x;sh.visible=shOn&&s>.05;if(!sh.visible)return;
+        sh.position.set(h.position.x,h.position.y-1.25*s-.12,h.position.z);sh.scale.set(1.9*s,1.1*s,1);sh.material.opacity=.42;});
+    }
+    lastWorld=world;
+
+    /* HTML tags that follow 3D objects */
+    const h4=pouches[4];place(freeTag,h4.getWorldPosition(tmp.clone()).add(new V3(0,1.15*h4.scale.y,0)),!inTun&&cur==='offer'&&h4.scale.x>.1);
+    const catOn=!inTun&&bubbleOn&&cat.g.scale.x>.1&&!cat.moving;
+    place(bubble,cat.head.getWorldPosition(tmp.clone()).add(new V3(0,.45*cat.g.scale.y,0)),catOn,6,0,'0%','-100%');
+    famVis=!inTun&&cur==='family'&&fam.scale.x>.3;
+    famTags.forEach((el,i)=>place(el,famG[i].getWorldPosition(tmp.clone()),famVis,22,0,'0%','-50%'));
+
+    renderer.render(scene,cam);
+  });
+
+  addEventListener('resize',()=>{renderer.setSize(innerWidth,innerHeight);cam.aspect=innerWidth/innerHeight;cam.updateProjectionMatrix();activate(cur,true);placeKnob();});
+  activate('hero',true);
+  gsap.from(pouches[0].rotation,{y:-Math.PI*2.2,duration:2.4,ease:'power3.out'});gsap.from(pouches[0].scale,{x:.001,y:.001,z:.001,duration:1.6,ease:'back.out(1.3)'});
+  return {activate,pour,setFmt(n){fmtN=n;if(cur==='formats')layout(n===1?'f1':'f4');},refreshBubble(){if(bubbleOn)bubble.textContent=T[lang][bubbleKey];}};
+}
+
+try{three=init3D();}catch(e){console.warn('3D disabled:',e);document.body.classList.add('no-3d');}
+applyLang();
+document.fonts?.ready.then(placeKnob);
+</script>
+</body>
+</html>
